@@ -1,0 +1,30 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "botanypotstiers:mega_upgrade"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "group": "botanypotstiers:mega_upgrade",
+    "pattern": [
+      "BBA"
+    ],
+    "key": {
+      "B": {
+        "item": "minecraft:netherite_block"
+      },
+      "A": {
+        "item": "minecraft:enchanted_golden_apple"
+      }
+    },
+    "result": {
+      "item": "botanypotstiers:mega_upgrade",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "botanypotstiers:elite_gray_concrete_waxed_botany_pot",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

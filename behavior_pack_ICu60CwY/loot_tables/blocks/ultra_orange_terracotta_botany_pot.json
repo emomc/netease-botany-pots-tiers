@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "botanypotstiers:ultra_orange_terracotta_botany_pot",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

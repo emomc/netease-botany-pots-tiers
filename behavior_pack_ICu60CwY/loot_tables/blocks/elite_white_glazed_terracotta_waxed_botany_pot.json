@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "botanypotstiers:elite_white_glazed_terracotta_waxed_botany_pot",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "namespace": "botanypotstiers",
+  "basic_grid": {
+    "type": "grid",
+    "size": [
+      72,
+      18
+    ],
+    "grid_dimensions": [
+      2,
+      1
+    ],
+    "grid_item_template": "netease_container.custom_grid_item",
+    "collection_name": "netease_container",
+    "maximum_grid_items": 2
+  },
+  "hopper_grid": {
+    "type": "grid",
+    "size": [
+      90,
+      54
+    ],
+    "grid_dimensions": [
+      5,
+      3
+    ],
+    "grid_item_template": "netease_container.custom_grid_item",
+    "collection_name": "netease_container",
+    "maximum_grid_items": 15
+  },
+  "basic_panel": {
+    "type": "panel",
+    "size": [
+      176,
+      166
+    ],
+    "controls": [
+      {
+        "title@common.container_label": {
+          "text": "#container_title",
+          "offset": [
+            8,
+            6
+          ]
+        }
+      },
+      {
+        "basic_grid@botanypotstiers.basic_grid": {
+          "offset": [
+            52,
+            28
+          ]
+        }
+      },
+      {
+        "inventory_panel@common.inventory_panel_bottom_half_with_label": {
+          "offset": [
+            0,
+            72
+          ]
+        }
+      },
+      {
+        "hotbar@common.hotbar_grid_template": {
+          "offset": [
+            0,
+            130
+          ]
+        }
+      }
+    ]
+  },
+  "hopper_panel": {
+    "type": "panel",
+    "size": [
+      176,
+      184
+    ],
+    "controls": [
+      {
+        "title@common.container_label": {
+          "text": "#container_title",
+          "offset": [
+            8,
+            6
+          ]
+        }
+      },
+      {
+        "hopper_grid@botanypotstiers.hopper_grid": {
+          "offset": [
+            43,
+            20
+          ]
+        }
+      },
+      {
+        "inventory_panel@common.inventory_panel_bottom_half_with_label": {
+          "offset": [
+            0,
+            90
+          ]
+        }
+      },
+      {
+        "hotbar@common.hotbar_grid_template": {
+          "offset": [
+            0,
+            148
+          ]
+        }
+      }
+    ]
+  },
+  "basic_pot_screen@common.inventory_screen_common": {
+    "$screen_content": "botanypotstiers.basic_panel",
+    "$screen_bg_content": "common.screen_background"
+  },
+  "hopper_pot_screen@common.inventory_screen_common": {
+    "$screen_content": "botanypotstiers.hopper_panel",
+    "$screen_bg_content": "common.screen_background"
+  }
+}

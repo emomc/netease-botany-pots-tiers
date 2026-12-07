@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "botanypotstiers:ultra_yellow_terracotta_hopper_botany_pot",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

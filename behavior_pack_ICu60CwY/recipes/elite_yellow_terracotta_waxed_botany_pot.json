@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "botanypotstiers:elite_yellow_terracotta_waxed_botany_pot"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "group": "botanypotstiers:waxed_elite_pot",
+    "ingredients": [
+      {
+        "item": "minecraft:honeycomb"
+      },
+      {
+        "item": "botanypotstiers:elite_yellow_terracotta_botany_pot"
+      }
+    ],
+    "result": {
+      "item": "botanypotstiers:elite_yellow_terracotta_waxed_botany_pot",
+      "count": 1
+    }
+  }
+}

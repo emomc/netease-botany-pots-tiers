@@ -1,0 +1,38 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "botanypotstiers:mega_light_blue_concrete_hopper_botany_pot_upgrade"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "group": "botanypotstiers:mega_hopper_pot",
+    "pattern": [
+      "MAM",
+      "MPM",
+      "BMB"
+    ],
+    "key": {
+      "M": {
+        "item": "minecraft:light_blue_concrete"
+      },
+      "A": {
+        "item": "minecraft:enchanted_golden_apple"
+      },
+      "P": {
+        "item": "botanypotstiers:ultra_light_blue_concrete_hopper_botany_pot"
+      },
+      "B": {
+        "item": "minecraft:netherite_block"
+      }
+    },
+    "result": {
+      "item": "botanypotstiers:mega_light_blue_concrete_hopper_botany_pot",
+      "count": 1
+    }
+  }
+}

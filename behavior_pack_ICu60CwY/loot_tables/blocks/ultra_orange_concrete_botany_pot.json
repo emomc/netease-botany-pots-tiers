@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "botanypotstiers:ultra_orange_concrete_botany_pot",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

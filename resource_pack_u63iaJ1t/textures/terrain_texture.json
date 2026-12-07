@@ -1,0 +1,210 @@
+{
+  "resource_pack_name": "Botany Pots Tiers",
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "bpt_terracotta": {
+      "textures": "textures/blocks/terracotta"
+    },
+    "bpt_black_terracotta": {
+      "textures": "textures/blocks/black_terracotta"
+    },
+    "bpt_black_glazed_terracotta": {
+      "textures": "textures/blocks/black_glazed_terracotta"
+    },
+    "bpt_black_concrete": {
+      "textures": "textures/blocks/black_concrete"
+    },
+    "bpt_blue_terracotta": {
+      "textures": "textures/blocks/blue_terracotta"
+    },
+    "bpt_blue_glazed_terracotta": {
+      "textures": "textures/blocks/blue_glazed_terracotta"
+    },
+    "bpt_blue_concrete": {
+      "textures": "textures/blocks/blue_concrete"
+    },
+    "bpt_brown_terracotta": {
+      "textures": "textures/blocks/brown_terracotta"
+    },
+    "bpt_brown_glazed_terracotta": {
+      "textures": "textures/blocks/brown_glazed_terracotta"
+    },
+    "bpt_brown_concrete": {
+      "textures": "textures/blocks/brown_concrete"
+    },
+    "bpt_cyan_terracotta": {
+      "textures": "textures/blocks/cyan_terracotta"
+    },
+    "bpt_cyan_glazed_terracotta": {
+      "textures": "textures/blocks/cyan_glazed_terracotta"
+    },
+    "bpt_cyan_concrete": {
+      "textures": "textures/blocks/cyan_concrete"
+    },
+    "bpt_gray_terracotta": {
+      "textures": "textures/blocks/gray_terracotta"
+    },
+    "bpt_gray_glazed_terracotta": {
+      "textures": "textures/blocks/gray_glazed_terracotta"
+    },
+    "bpt_gray_concrete": {
+      "textures": "textures/blocks/gray_concrete"
+    },
+    "bpt_green_terracotta": {
+      "textures": "textures/blocks/green_terracotta"
+    },
+    "bpt_green_glazed_terracotta": {
+      "textures": "textures/blocks/green_glazed_terracotta"
+    },
+    "bpt_green_concrete": {
+      "textures": "textures/blocks/green_concrete"
+    },
+    "bpt_light_blue_terracotta": {
+      "textures": "textures/blocks/light_blue_terracotta"
+    },
+    "bpt_light_blue_glazed_terracotta": {
+      "textures": "textures/blocks/light_blue_glazed_terracotta"
+    },
+    "bpt_light_blue_concrete": {
+      "textures": "textures/blocks/light_blue_concrete"
+    },
+    "bpt_light_gray_terracotta": {
+      "textures": "textures/blocks/light_gray_terracotta"
+    },
+    "bpt_light_gray_glazed_terracotta": {
+      "textures": "textures/blocks/light_gray_glazed_terracotta"
+    },
+    "bpt_light_gray_concrete": {
+      "textures": "textures/blocks/light_gray_concrete"
+    },
+    "bpt_lime_terracotta": {
+      "textures": "textures/blocks/lime_terracotta"
+    },
+    "bpt_lime_glazed_terracotta": {
+      "textures": "textures/blocks/lime_glazed_terracotta"
+    },
+    "bpt_lime_concrete": {
+      "textures": "textures/blocks/lime_concrete"
+    },
+    "bpt_magenta_terracotta": {
+      "textures": "textures/blocks/magenta_terracotta"
+    },
+    "bpt_magenta_glazed_terracotta": {
+      "textures": "textures/blocks/magenta_glazed_terracotta"
+    },
+    "bpt_magenta_concrete": {
+      "textures": "textures/blocks/magenta_concrete"
+    },
+    "bpt_orange_terracotta": {
+      "textures": "textures/blocks/orange_terracotta"
+    },
+    "bpt_orange_glazed_terracotta": {
+      "textures": "textures/blocks/orange_glazed_terracotta"
+    },
+    "bpt_orange_concrete": {
+      "textures": "textures/blocks/orange_concrete"
+    },
+    "bpt_pink_terracotta": {
+      "textures": "textures/blocks/pink_terracotta"
+    },
+    "bpt_pink_glazed_terracotta": {
+      "textures": "textures/blocks/pink_glazed_terracotta"
+    },
+    "bpt_pink_concrete": {
+      "textures": "textures/blocks/pink_concrete"
+    },
+    "bpt_purple_terracotta": {
+      "textures": "textures/blocks/purple_terracotta"
+    },
+    "bpt_purple_glazed_terracotta": {
+      "textures": "textures/blocks/purple_glazed_terracotta"
+    },
+    "bpt_purple_concrete": {
+      "textures": "textures/blocks/purple_concrete"
+    },
+    "bpt_red_terracotta": {
+      "textures": "textures/blocks/red_terracotta"
+    },
+    "bpt_red_glazed_terracotta": {
+      "textures": "textures/blocks/red_glazed_terracotta"
+    },
+    "bpt_red_concrete": {
+      "textures": "textures/blocks/red_concrete"
+    },
+    "bpt_white_terracotta": {
+      "textures": "textures/blocks/white_terracotta"
+    },
+    "bpt_white_glazed_terracotta": {
+      "textures": "textures/blocks/white_glazed_terracotta"
+    },
+    "bpt_white_concrete": {
+      "textures": "textures/blocks/white_concrete"
+    },
+    "bpt_yellow_terracotta": {
+      "textures": "textures/blocks/yellow_terracotta"
+    },
+    "bpt_yellow_glazed_terracotta": {
+      "textures": "textures/blocks/yellow_glazed_terracotta"
+    },
+    "bpt_yellow_concrete": {
+      "textures": "textures/blocks/yellow_concrete"
+    },
+    "bpt_bricks": {
+      "textures": "textures/blocks/bricks"
+    },
+    "bpt_stone_bricks": {
+      "textures": "textures/blocks/stone_bricks"
+    },
+    "bpt_mossy_stone_bricks": {
+      "textures": "textures/blocks/mossy_stone_bricks"
+    },
+    "bpt_deepslate_bricks": {
+      "textures": "textures/blocks/deepslate_bricks"
+    },
+    "bpt_tuff_bricks": {
+      "textures": "textures/blocks/tuff_bricks"
+    },
+    "bpt_mud_bricks": {
+      "textures": "textures/blocks/mud_bricks"
+    },
+    "bpt_prismarine_bricks": {
+      "textures": "textures/blocks/prismarine_bricks"
+    },
+    "bpt_nether_bricks": {
+      "textures": "textures/blocks/nether_bricks"
+    },
+    "bpt_red_nether_bricks": {
+      "textures": "textures/blocks/red_nether_bricks"
+    },
+    "bpt_polished_blackstone_bricks": {
+      "textures": "textures/blocks/polished_blackstone_bricks"
+    },
+    "bpt_end_stone_bricks": {
+      "textures": "textures/blocks/end_stone_bricks"
+    },
+    "bpt_quartz_bricks": {
+      "textures": "textures/blocks/quartz_bricks"
+    },
+    "bpt_regular": {
+      "textures": "textures/blocks/regular"
+    },
+    "bpt_elite": {
+      "textures": "textures/blocks/elite"
+    },
+    "bpt_ultra": {
+      "textures": "textures/blocks/ultra"
+    },
+    "bpt_mega": {
+      "textures": "textures/blocks/mega"
+    },
+    "bpt_hopper_outside": {
+      "textures": "textures/blocks/hopper_outside"
+    },
+    "bpt_hopper_inside": {
+      "textures": "textures/blocks/hopper_inside"
+    },
+    "bpt_hopper_top": {
+      "textures": "textures/blocks/hopper_top"
+    }
+  }
+}

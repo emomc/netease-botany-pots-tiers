@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "botanypotstiers:elite_end_stone_bricks_hopper_botany_pot"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "group": "botanypotstiers:elite_hopper_pot",
+    "ingredients": [
+      {
+        "item": "minecraft:hopper"
+      },
+      {
+        "item": "botanypotstiers:elite_end_stone_bricks_botany_pot"
+      }
+    ],
+    "result": {
+      "item": "botanypotstiers:elite_end_stone_bricks_hopper_botany_pot",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "botanypotstiers:mega_white_terracotta_hopper_botany_pot_upgrade_quick"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "group": "botanypotstiers:quick_mega_hopper_pot",
+    "pattern": [
+      "HMA",
+      "MPM",
+      "BMB"
+    ],
+    "key": {
+      "M": {
+        "item": "minecraft:white_terracotta"
+      },
+      "A": {
+        "item": "minecraft:enchanted_golden_apple"
+      },
+      "P": {
+        "item": "botanypotstiers:ultra_white_terracotta_botany_pot"
+      },
+      "B": {
+        "item": "minecraft:netherite_block"
+      },
+      "H": {
+        "item": "minecraft:hopper"
+      }
+    },
+    "result": {
+      "item": "botanypotstiers:mega_white_terracotta_hopper_botany_pot",
+      "count": 1
+    }
+  }
+}

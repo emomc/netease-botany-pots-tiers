@@ -1,0 +1,10 @@
+{
+  "category": [
+    {
+      "name": "botany_pots",
+      "labelText": "itemCategory.name.botany_pots",
+      "icon": "textures/blocks/terracotta",
+      "sort_by_identifier": false
+    }
+  ]
+}

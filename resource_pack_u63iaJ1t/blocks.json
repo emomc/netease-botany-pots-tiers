@@ -1,0 +1,3663 @@
+{
+  "format_version": "1.21.90",
+  "botanypotstiers:regular_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_terracotta",
+    "carried_textures": "bpt_terracotta"
+  },
+  "botanypotstiers:regular_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_terracotta",
+    "carried_textures": "bpt_terracotta"
+  },
+  "botanypotstiers:regular_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_terracotta",
+    "carried_textures": "bpt_terracotta"
+  },
+  "botanypotstiers:regular_black_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_terracotta",
+    "carried_textures": "bpt_black_terracotta"
+  },
+  "botanypotstiers:regular_black_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_terracotta",
+    "carried_textures": "bpt_black_terracotta"
+  },
+  "botanypotstiers:regular_black_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_terracotta",
+    "carried_textures": "bpt_black_terracotta"
+  },
+  "botanypotstiers:regular_black_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_glazed_terracotta",
+    "carried_textures": "bpt_black_glazed_terracotta"
+  },
+  "botanypotstiers:regular_black_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_glazed_terracotta",
+    "carried_textures": "bpt_black_glazed_terracotta"
+  },
+  "botanypotstiers:regular_black_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_glazed_terracotta",
+    "carried_textures": "bpt_black_glazed_terracotta"
+  },
+  "botanypotstiers:regular_black_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_concrete",
+    "carried_textures": "bpt_black_concrete"
+  },
+  "botanypotstiers:regular_black_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_concrete",
+    "carried_textures": "bpt_black_concrete"
+  },
+  "botanypotstiers:regular_black_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_concrete",
+    "carried_textures": "bpt_black_concrete"
+  },
+  "botanypotstiers:regular_blue_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_terracotta",
+    "carried_textures": "bpt_blue_terracotta"
+  },
+  "botanypotstiers:regular_blue_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_terracotta",
+    "carried_textures": "bpt_blue_terracotta"
+  },
+  "botanypotstiers:regular_blue_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_terracotta",
+    "carried_textures": "bpt_blue_terracotta"
+  },
+  "botanypotstiers:regular_blue_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_glazed_terracotta",
+    "carried_textures": "bpt_blue_glazed_terracotta"
+  },
+  "botanypotstiers:regular_blue_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_glazed_terracotta",
+    "carried_textures": "bpt_blue_glazed_terracotta"
+  },
+  "botanypotstiers:regular_blue_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_glazed_terracotta",
+    "carried_textures": "bpt_blue_glazed_terracotta"
+  },
+  "botanypotstiers:regular_blue_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_concrete",
+    "carried_textures": "bpt_blue_concrete"
+  },
+  "botanypotstiers:regular_blue_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_concrete",
+    "carried_textures": "bpt_blue_concrete"
+  },
+  "botanypotstiers:regular_blue_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_concrete",
+    "carried_textures": "bpt_blue_concrete"
+  },
+  "botanypotstiers:regular_brown_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_terracotta",
+    "carried_textures": "bpt_brown_terracotta"
+  },
+  "botanypotstiers:regular_brown_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_terracotta",
+    "carried_textures": "bpt_brown_terracotta"
+  },
+  "botanypotstiers:regular_brown_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_terracotta",
+    "carried_textures": "bpt_brown_terracotta"
+  },
+  "botanypotstiers:regular_brown_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_glazed_terracotta",
+    "carried_textures": "bpt_brown_glazed_terracotta"
+  },
+  "botanypotstiers:regular_brown_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_glazed_terracotta",
+    "carried_textures": "bpt_brown_glazed_terracotta"
+  },
+  "botanypotstiers:regular_brown_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_glazed_terracotta",
+    "carried_textures": "bpt_brown_glazed_terracotta"
+  },
+  "botanypotstiers:regular_brown_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_concrete",
+    "carried_textures": "bpt_brown_concrete"
+  },
+  "botanypotstiers:regular_brown_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_concrete",
+    "carried_textures": "bpt_brown_concrete"
+  },
+  "botanypotstiers:regular_brown_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_concrete",
+    "carried_textures": "bpt_brown_concrete"
+  },
+  "botanypotstiers:regular_cyan_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_terracotta",
+    "carried_textures": "bpt_cyan_terracotta"
+  },
+  "botanypotstiers:regular_cyan_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_terracotta",
+    "carried_textures": "bpt_cyan_terracotta"
+  },
+  "botanypotstiers:regular_cyan_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_terracotta",
+    "carried_textures": "bpt_cyan_terracotta"
+  },
+  "botanypotstiers:regular_cyan_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_glazed_terracotta",
+    "carried_textures": "bpt_cyan_glazed_terracotta"
+  },
+  "botanypotstiers:regular_cyan_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_glazed_terracotta",
+    "carried_textures": "bpt_cyan_glazed_terracotta"
+  },
+  "botanypotstiers:regular_cyan_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_glazed_terracotta",
+    "carried_textures": "bpt_cyan_glazed_terracotta"
+  },
+  "botanypotstiers:regular_cyan_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_concrete",
+    "carried_textures": "bpt_cyan_concrete"
+  },
+  "botanypotstiers:regular_cyan_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_concrete",
+    "carried_textures": "bpt_cyan_concrete"
+  },
+  "botanypotstiers:regular_cyan_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_concrete",
+    "carried_textures": "bpt_cyan_concrete"
+  },
+  "botanypotstiers:regular_gray_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_terracotta",
+    "carried_textures": "bpt_gray_terracotta"
+  },
+  "botanypotstiers:regular_gray_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_terracotta",
+    "carried_textures": "bpt_gray_terracotta"
+  },
+  "botanypotstiers:regular_gray_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_terracotta",
+    "carried_textures": "bpt_gray_terracotta"
+  },
+  "botanypotstiers:regular_gray_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_glazed_terracotta",
+    "carried_textures": "bpt_gray_glazed_terracotta"
+  },
+  "botanypotstiers:regular_gray_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_glazed_terracotta",
+    "carried_textures": "bpt_gray_glazed_terracotta"
+  },
+  "botanypotstiers:regular_gray_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_glazed_terracotta",
+    "carried_textures": "bpt_gray_glazed_terracotta"
+  },
+  "botanypotstiers:regular_gray_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_concrete",
+    "carried_textures": "bpt_gray_concrete"
+  },
+  "botanypotstiers:regular_gray_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_concrete",
+    "carried_textures": "bpt_gray_concrete"
+  },
+  "botanypotstiers:regular_gray_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_concrete",
+    "carried_textures": "bpt_gray_concrete"
+  },
+  "botanypotstiers:regular_green_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_terracotta",
+    "carried_textures": "bpt_green_terracotta"
+  },
+  "botanypotstiers:regular_green_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_terracotta",
+    "carried_textures": "bpt_green_terracotta"
+  },
+  "botanypotstiers:regular_green_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_terracotta",
+    "carried_textures": "bpt_green_terracotta"
+  },
+  "botanypotstiers:regular_green_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_glazed_terracotta",
+    "carried_textures": "bpt_green_glazed_terracotta"
+  },
+  "botanypotstiers:regular_green_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_glazed_terracotta",
+    "carried_textures": "bpt_green_glazed_terracotta"
+  },
+  "botanypotstiers:regular_green_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_glazed_terracotta",
+    "carried_textures": "bpt_green_glazed_terracotta"
+  },
+  "botanypotstiers:regular_green_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_concrete",
+    "carried_textures": "bpt_green_concrete"
+  },
+  "botanypotstiers:regular_green_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_concrete",
+    "carried_textures": "bpt_green_concrete"
+  },
+  "botanypotstiers:regular_green_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_concrete",
+    "carried_textures": "bpt_green_concrete"
+  },
+  "botanypotstiers:regular_light_blue_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_terracotta",
+    "carried_textures": "bpt_light_blue_terracotta"
+  },
+  "botanypotstiers:regular_light_blue_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_terracotta",
+    "carried_textures": "bpt_light_blue_terracotta"
+  },
+  "botanypotstiers:regular_light_blue_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_terracotta",
+    "carried_textures": "bpt_light_blue_terracotta"
+  },
+  "botanypotstiers:regular_light_blue_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_glazed_terracotta",
+    "carried_textures": "bpt_light_blue_glazed_terracotta"
+  },
+  "botanypotstiers:regular_light_blue_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_glazed_terracotta",
+    "carried_textures": "bpt_light_blue_glazed_terracotta"
+  },
+  "botanypotstiers:regular_light_blue_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_glazed_terracotta",
+    "carried_textures": "bpt_light_blue_glazed_terracotta"
+  },
+  "botanypotstiers:regular_light_blue_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_concrete",
+    "carried_textures": "bpt_light_blue_concrete"
+  },
+  "botanypotstiers:regular_light_blue_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_concrete",
+    "carried_textures": "bpt_light_blue_concrete"
+  },
+  "botanypotstiers:regular_light_blue_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_concrete",
+    "carried_textures": "bpt_light_blue_concrete"
+  },
+  "botanypotstiers:regular_light_gray_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_terracotta",
+    "carried_textures": "bpt_light_gray_terracotta"
+  },
+  "botanypotstiers:regular_light_gray_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_terracotta",
+    "carried_textures": "bpt_light_gray_terracotta"
+  },
+  "botanypotstiers:regular_light_gray_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_terracotta",
+    "carried_textures": "bpt_light_gray_terracotta"
+  },
+  "botanypotstiers:regular_light_gray_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_glazed_terracotta",
+    "carried_textures": "bpt_light_gray_glazed_terracotta"
+  },
+  "botanypotstiers:regular_light_gray_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_glazed_terracotta",
+    "carried_textures": "bpt_light_gray_glazed_terracotta"
+  },
+  "botanypotstiers:regular_light_gray_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_glazed_terracotta",
+    "carried_textures": "bpt_light_gray_glazed_terracotta"
+  },
+  "botanypotstiers:regular_light_gray_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_concrete",
+    "carried_textures": "bpt_light_gray_concrete"
+  },
+  "botanypotstiers:regular_light_gray_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_concrete",
+    "carried_textures": "bpt_light_gray_concrete"
+  },
+  "botanypotstiers:regular_light_gray_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_concrete",
+    "carried_textures": "bpt_light_gray_concrete"
+  },
+  "botanypotstiers:regular_lime_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_terracotta",
+    "carried_textures": "bpt_lime_terracotta"
+  },
+  "botanypotstiers:regular_lime_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_terracotta",
+    "carried_textures": "bpt_lime_terracotta"
+  },
+  "botanypotstiers:regular_lime_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_terracotta",
+    "carried_textures": "bpt_lime_terracotta"
+  },
+  "botanypotstiers:regular_lime_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_glazed_terracotta",
+    "carried_textures": "bpt_lime_glazed_terracotta"
+  },
+  "botanypotstiers:regular_lime_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_glazed_terracotta",
+    "carried_textures": "bpt_lime_glazed_terracotta"
+  },
+  "botanypotstiers:regular_lime_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_glazed_terracotta",
+    "carried_textures": "bpt_lime_glazed_terracotta"
+  },
+  "botanypotstiers:regular_lime_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_concrete",
+    "carried_textures": "bpt_lime_concrete"
+  },
+  "botanypotstiers:regular_lime_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_concrete",
+    "carried_textures": "bpt_lime_concrete"
+  },
+  "botanypotstiers:regular_lime_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_concrete",
+    "carried_textures": "bpt_lime_concrete"
+  },
+  "botanypotstiers:regular_magenta_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_terracotta",
+    "carried_textures": "bpt_magenta_terracotta"
+  },
+  "botanypotstiers:regular_magenta_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_terracotta",
+    "carried_textures": "bpt_magenta_terracotta"
+  },
+  "botanypotstiers:regular_magenta_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_terracotta",
+    "carried_textures": "bpt_magenta_terracotta"
+  },
+  "botanypotstiers:regular_magenta_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_glazed_terracotta",
+    "carried_textures": "bpt_magenta_glazed_terracotta"
+  },
+  "botanypotstiers:regular_magenta_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_glazed_terracotta",
+    "carried_textures": "bpt_magenta_glazed_terracotta"
+  },
+  "botanypotstiers:regular_magenta_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_glazed_terracotta",
+    "carried_textures": "bpt_magenta_glazed_terracotta"
+  },
+  "botanypotstiers:regular_magenta_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_concrete",
+    "carried_textures": "bpt_magenta_concrete"
+  },
+  "botanypotstiers:regular_magenta_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_concrete",
+    "carried_textures": "bpt_magenta_concrete"
+  },
+  "botanypotstiers:regular_magenta_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_concrete",
+    "carried_textures": "bpt_magenta_concrete"
+  },
+  "botanypotstiers:regular_orange_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_terracotta",
+    "carried_textures": "bpt_orange_terracotta"
+  },
+  "botanypotstiers:regular_orange_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_terracotta",
+    "carried_textures": "bpt_orange_terracotta"
+  },
+  "botanypotstiers:regular_orange_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_terracotta",
+    "carried_textures": "bpt_orange_terracotta"
+  },
+  "botanypotstiers:regular_orange_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_glazed_terracotta",
+    "carried_textures": "bpt_orange_glazed_terracotta"
+  },
+  "botanypotstiers:regular_orange_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_glazed_terracotta",
+    "carried_textures": "bpt_orange_glazed_terracotta"
+  },
+  "botanypotstiers:regular_orange_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_glazed_terracotta",
+    "carried_textures": "bpt_orange_glazed_terracotta"
+  },
+  "botanypotstiers:regular_orange_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_concrete",
+    "carried_textures": "bpt_orange_concrete"
+  },
+  "botanypotstiers:regular_orange_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_concrete",
+    "carried_textures": "bpt_orange_concrete"
+  },
+  "botanypotstiers:regular_orange_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_concrete",
+    "carried_textures": "bpt_orange_concrete"
+  },
+  "botanypotstiers:regular_pink_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_terracotta",
+    "carried_textures": "bpt_pink_terracotta"
+  },
+  "botanypotstiers:regular_pink_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_terracotta",
+    "carried_textures": "bpt_pink_terracotta"
+  },
+  "botanypotstiers:regular_pink_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_terracotta",
+    "carried_textures": "bpt_pink_terracotta"
+  },
+  "botanypotstiers:regular_pink_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_glazed_terracotta",
+    "carried_textures": "bpt_pink_glazed_terracotta"
+  },
+  "botanypotstiers:regular_pink_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_glazed_terracotta",
+    "carried_textures": "bpt_pink_glazed_terracotta"
+  },
+  "botanypotstiers:regular_pink_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_glazed_terracotta",
+    "carried_textures": "bpt_pink_glazed_terracotta"
+  },
+  "botanypotstiers:regular_pink_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_concrete",
+    "carried_textures": "bpt_pink_concrete"
+  },
+  "botanypotstiers:regular_pink_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_concrete",
+    "carried_textures": "bpt_pink_concrete"
+  },
+  "botanypotstiers:regular_pink_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_concrete",
+    "carried_textures": "bpt_pink_concrete"
+  },
+  "botanypotstiers:regular_purple_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_terracotta",
+    "carried_textures": "bpt_purple_terracotta"
+  },
+  "botanypotstiers:regular_purple_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_terracotta",
+    "carried_textures": "bpt_purple_terracotta"
+  },
+  "botanypotstiers:regular_purple_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_terracotta",
+    "carried_textures": "bpt_purple_terracotta"
+  },
+  "botanypotstiers:regular_purple_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_glazed_terracotta",
+    "carried_textures": "bpt_purple_glazed_terracotta"
+  },
+  "botanypotstiers:regular_purple_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_glazed_terracotta",
+    "carried_textures": "bpt_purple_glazed_terracotta"
+  },
+  "botanypotstiers:regular_purple_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_glazed_terracotta",
+    "carried_textures": "bpt_purple_glazed_terracotta"
+  },
+  "botanypotstiers:regular_purple_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_concrete",
+    "carried_textures": "bpt_purple_concrete"
+  },
+  "botanypotstiers:regular_purple_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_concrete",
+    "carried_textures": "bpt_purple_concrete"
+  },
+  "botanypotstiers:regular_purple_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_concrete",
+    "carried_textures": "bpt_purple_concrete"
+  },
+  "botanypotstiers:regular_red_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_terracotta",
+    "carried_textures": "bpt_red_terracotta"
+  },
+  "botanypotstiers:regular_red_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_terracotta",
+    "carried_textures": "bpt_red_terracotta"
+  },
+  "botanypotstiers:regular_red_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_terracotta",
+    "carried_textures": "bpt_red_terracotta"
+  },
+  "botanypotstiers:regular_red_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_glazed_terracotta",
+    "carried_textures": "bpt_red_glazed_terracotta"
+  },
+  "botanypotstiers:regular_red_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_glazed_terracotta",
+    "carried_textures": "bpt_red_glazed_terracotta"
+  },
+  "botanypotstiers:regular_red_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_glazed_terracotta",
+    "carried_textures": "bpt_red_glazed_terracotta"
+  },
+  "botanypotstiers:regular_red_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_concrete",
+    "carried_textures": "bpt_red_concrete"
+  },
+  "botanypotstiers:regular_red_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_concrete",
+    "carried_textures": "bpt_red_concrete"
+  },
+  "botanypotstiers:regular_red_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_concrete",
+    "carried_textures": "bpt_red_concrete"
+  },
+  "botanypotstiers:regular_white_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_terracotta",
+    "carried_textures": "bpt_white_terracotta"
+  },
+  "botanypotstiers:regular_white_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_terracotta",
+    "carried_textures": "bpt_white_terracotta"
+  },
+  "botanypotstiers:regular_white_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_terracotta",
+    "carried_textures": "bpt_white_terracotta"
+  },
+  "botanypotstiers:regular_white_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_glazed_terracotta",
+    "carried_textures": "bpt_white_glazed_terracotta"
+  },
+  "botanypotstiers:regular_white_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_glazed_terracotta",
+    "carried_textures": "bpt_white_glazed_terracotta"
+  },
+  "botanypotstiers:regular_white_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_glazed_terracotta",
+    "carried_textures": "bpt_white_glazed_terracotta"
+  },
+  "botanypotstiers:regular_white_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_concrete",
+    "carried_textures": "bpt_white_concrete"
+  },
+  "botanypotstiers:regular_white_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_concrete",
+    "carried_textures": "bpt_white_concrete"
+  },
+  "botanypotstiers:regular_white_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_concrete",
+    "carried_textures": "bpt_white_concrete"
+  },
+  "botanypotstiers:regular_yellow_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_terracotta",
+    "carried_textures": "bpt_yellow_terracotta"
+  },
+  "botanypotstiers:regular_yellow_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_terracotta",
+    "carried_textures": "bpt_yellow_terracotta"
+  },
+  "botanypotstiers:regular_yellow_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_terracotta",
+    "carried_textures": "bpt_yellow_terracotta"
+  },
+  "botanypotstiers:regular_yellow_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_glazed_terracotta",
+    "carried_textures": "bpt_yellow_glazed_terracotta"
+  },
+  "botanypotstiers:regular_yellow_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_glazed_terracotta",
+    "carried_textures": "bpt_yellow_glazed_terracotta"
+  },
+  "botanypotstiers:regular_yellow_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_glazed_terracotta",
+    "carried_textures": "bpt_yellow_glazed_terracotta"
+  },
+  "botanypotstiers:regular_yellow_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_concrete",
+    "carried_textures": "bpt_yellow_concrete"
+  },
+  "botanypotstiers:regular_yellow_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_concrete",
+    "carried_textures": "bpt_yellow_concrete"
+  },
+  "botanypotstiers:regular_yellow_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_concrete",
+    "carried_textures": "bpt_yellow_concrete"
+  },
+  "botanypotstiers:regular_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_bricks",
+    "carried_textures": "bpt_bricks"
+  },
+  "botanypotstiers:regular_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_bricks",
+    "carried_textures": "bpt_bricks"
+  },
+  "botanypotstiers:regular_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_bricks",
+    "carried_textures": "bpt_bricks"
+  },
+  "botanypotstiers:regular_stone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_stone_bricks",
+    "carried_textures": "bpt_stone_bricks"
+  },
+  "botanypotstiers:regular_stone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_stone_bricks",
+    "carried_textures": "bpt_stone_bricks"
+  },
+  "botanypotstiers:regular_stone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_stone_bricks",
+    "carried_textures": "bpt_stone_bricks"
+  },
+  "botanypotstiers:regular_mossy_stone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mossy_stone_bricks",
+    "carried_textures": "bpt_mossy_stone_bricks"
+  },
+  "botanypotstiers:regular_mossy_stone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mossy_stone_bricks",
+    "carried_textures": "bpt_mossy_stone_bricks"
+  },
+  "botanypotstiers:regular_mossy_stone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mossy_stone_bricks",
+    "carried_textures": "bpt_mossy_stone_bricks"
+  },
+  "botanypotstiers:regular_deepslate_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_deepslate_bricks",
+    "carried_textures": "bpt_deepslate_bricks"
+  },
+  "botanypotstiers:regular_deepslate_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_deepslate_bricks",
+    "carried_textures": "bpt_deepslate_bricks"
+  },
+  "botanypotstiers:regular_deepslate_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_deepslate_bricks",
+    "carried_textures": "bpt_deepslate_bricks"
+  },
+  "botanypotstiers:regular_tuff_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_tuff_bricks",
+    "carried_textures": "bpt_tuff_bricks"
+  },
+  "botanypotstiers:regular_tuff_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_tuff_bricks",
+    "carried_textures": "bpt_tuff_bricks"
+  },
+  "botanypotstiers:regular_tuff_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_tuff_bricks",
+    "carried_textures": "bpt_tuff_bricks"
+  },
+  "botanypotstiers:regular_mud_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mud_bricks",
+    "carried_textures": "bpt_mud_bricks"
+  },
+  "botanypotstiers:regular_mud_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mud_bricks",
+    "carried_textures": "bpt_mud_bricks"
+  },
+  "botanypotstiers:regular_mud_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mud_bricks",
+    "carried_textures": "bpt_mud_bricks"
+  },
+  "botanypotstiers:regular_prismarine_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_prismarine_bricks",
+    "carried_textures": "bpt_prismarine_bricks"
+  },
+  "botanypotstiers:regular_prismarine_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_prismarine_bricks",
+    "carried_textures": "bpt_prismarine_bricks"
+  },
+  "botanypotstiers:regular_prismarine_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_prismarine_bricks",
+    "carried_textures": "bpt_prismarine_bricks"
+  },
+  "botanypotstiers:regular_nether_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_nether_bricks",
+    "carried_textures": "bpt_nether_bricks"
+  },
+  "botanypotstiers:regular_nether_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_nether_bricks",
+    "carried_textures": "bpt_nether_bricks"
+  },
+  "botanypotstiers:regular_nether_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_nether_bricks",
+    "carried_textures": "bpt_nether_bricks"
+  },
+  "botanypotstiers:regular_red_nether_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_nether_bricks",
+    "carried_textures": "bpt_red_nether_bricks"
+  },
+  "botanypotstiers:regular_red_nether_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_nether_bricks",
+    "carried_textures": "bpt_red_nether_bricks"
+  },
+  "botanypotstiers:regular_red_nether_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_nether_bricks",
+    "carried_textures": "bpt_red_nether_bricks"
+  },
+  "botanypotstiers:regular_polished_blackstone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_polished_blackstone_bricks",
+    "carried_textures": "bpt_polished_blackstone_bricks"
+  },
+  "botanypotstiers:regular_polished_blackstone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_polished_blackstone_bricks",
+    "carried_textures": "bpt_polished_blackstone_bricks"
+  },
+  "botanypotstiers:regular_polished_blackstone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_polished_blackstone_bricks",
+    "carried_textures": "bpt_polished_blackstone_bricks"
+  },
+  "botanypotstiers:regular_end_stone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_end_stone_bricks",
+    "carried_textures": "bpt_end_stone_bricks"
+  },
+  "botanypotstiers:regular_end_stone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_end_stone_bricks",
+    "carried_textures": "bpt_end_stone_bricks"
+  },
+  "botanypotstiers:regular_end_stone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_end_stone_bricks",
+    "carried_textures": "bpt_end_stone_bricks"
+  },
+  "botanypotstiers:regular_quartz_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_quartz_bricks",
+    "carried_textures": "bpt_quartz_bricks"
+  },
+  "botanypotstiers:regular_quartz_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_quartz_bricks",
+    "carried_textures": "bpt_quartz_bricks"
+  },
+  "botanypotstiers:regular_quartz_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_quartz_bricks",
+    "carried_textures": "bpt_quartz_bricks"
+  },
+  "botanypotstiers:elite_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_terracotta",
+    "carried_textures": "bpt_terracotta"
+  },
+  "botanypotstiers:elite_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_terracotta",
+    "carried_textures": "bpt_terracotta"
+  },
+  "botanypotstiers:elite_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_terracotta",
+    "carried_textures": "bpt_terracotta"
+  },
+  "botanypotstiers:elite_black_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_terracotta",
+    "carried_textures": "bpt_black_terracotta"
+  },
+  "botanypotstiers:elite_black_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_terracotta",
+    "carried_textures": "bpt_black_terracotta"
+  },
+  "botanypotstiers:elite_black_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_terracotta",
+    "carried_textures": "bpt_black_terracotta"
+  },
+  "botanypotstiers:elite_black_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_glazed_terracotta",
+    "carried_textures": "bpt_black_glazed_terracotta"
+  },
+  "botanypotstiers:elite_black_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_glazed_terracotta",
+    "carried_textures": "bpt_black_glazed_terracotta"
+  },
+  "botanypotstiers:elite_black_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_glazed_terracotta",
+    "carried_textures": "bpt_black_glazed_terracotta"
+  },
+  "botanypotstiers:elite_black_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_concrete",
+    "carried_textures": "bpt_black_concrete"
+  },
+  "botanypotstiers:elite_black_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_concrete",
+    "carried_textures": "bpt_black_concrete"
+  },
+  "botanypotstiers:elite_black_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_concrete",
+    "carried_textures": "bpt_black_concrete"
+  },
+  "botanypotstiers:elite_blue_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_terracotta",
+    "carried_textures": "bpt_blue_terracotta"
+  },
+  "botanypotstiers:elite_blue_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_terracotta",
+    "carried_textures": "bpt_blue_terracotta"
+  },
+  "botanypotstiers:elite_blue_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_terracotta",
+    "carried_textures": "bpt_blue_terracotta"
+  },
+  "botanypotstiers:elite_blue_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_glazed_terracotta",
+    "carried_textures": "bpt_blue_glazed_terracotta"
+  },
+  "botanypotstiers:elite_blue_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_glazed_terracotta",
+    "carried_textures": "bpt_blue_glazed_terracotta"
+  },
+  "botanypotstiers:elite_blue_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_glazed_terracotta",
+    "carried_textures": "bpt_blue_glazed_terracotta"
+  },
+  "botanypotstiers:elite_blue_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_concrete",
+    "carried_textures": "bpt_blue_concrete"
+  },
+  "botanypotstiers:elite_blue_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_concrete",
+    "carried_textures": "bpt_blue_concrete"
+  },
+  "botanypotstiers:elite_blue_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_concrete",
+    "carried_textures": "bpt_blue_concrete"
+  },
+  "botanypotstiers:elite_brown_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_terracotta",
+    "carried_textures": "bpt_brown_terracotta"
+  },
+  "botanypotstiers:elite_brown_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_terracotta",
+    "carried_textures": "bpt_brown_terracotta"
+  },
+  "botanypotstiers:elite_brown_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_terracotta",
+    "carried_textures": "bpt_brown_terracotta"
+  },
+  "botanypotstiers:elite_brown_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_glazed_terracotta",
+    "carried_textures": "bpt_brown_glazed_terracotta"
+  },
+  "botanypotstiers:elite_brown_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_glazed_terracotta",
+    "carried_textures": "bpt_brown_glazed_terracotta"
+  },
+  "botanypotstiers:elite_brown_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_glazed_terracotta",
+    "carried_textures": "bpt_brown_glazed_terracotta"
+  },
+  "botanypotstiers:elite_brown_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_concrete",
+    "carried_textures": "bpt_brown_concrete"
+  },
+  "botanypotstiers:elite_brown_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_concrete",
+    "carried_textures": "bpt_brown_concrete"
+  },
+  "botanypotstiers:elite_brown_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_concrete",
+    "carried_textures": "bpt_brown_concrete"
+  },
+  "botanypotstiers:elite_cyan_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_terracotta",
+    "carried_textures": "bpt_cyan_terracotta"
+  },
+  "botanypotstiers:elite_cyan_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_terracotta",
+    "carried_textures": "bpt_cyan_terracotta"
+  },
+  "botanypotstiers:elite_cyan_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_terracotta",
+    "carried_textures": "bpt_cyan_terracotta"
+  },
+  "botanypotstiers:elite_cyan_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_glazed_terracotta",
+    "carried_textures": "bpt_cyan_glazed_terracotta"
+  },
+  "botanypotstiers:elite_cyan_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_glazed_terracotta",
+    "carried_textures": "bpt_cyan_glazed_terracotta"
+  },
+  "botanypotstiers:elite_cyan_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_glazed_terracotta",
+    "carried_textures": "bpt_cyan_glazed_terracotta"
+  },
+  "botanypotstiers:elite_cyan_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_concrete",
+    "carried_textures": "bpt_cyan_concrete"
+  },
+  "botanypotstiers:elite_cyan_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_concrete",
+    "carried_textures": "bpt_cyan_concrete"
+  },
+  "botanypotstiers:elite_cyan_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_concrete",
+    "carried_textures": "bpt_cyan_concrete"
+  },
+  "botanypotstiers:elite_gray_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_terracotta",
+    "carried_textures": "bpt_gray_terracotta"
+  },
+  "botanypotstiers:elite_gray_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_terracotta",
+    "carried_textures": "bpt_gray_terracotta"
+  },
+  "botanypotstiers:elite_gray_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_terracotta",
+    "carried_textures": "bpt_gray_terracotta"
+  },
+  "botanypotstiers:elite_gray_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_glazed_terracotta",
+    "carried_textures": "bpt_gray_glazed_terracotta"
+  },
+  "botanypotstiers:elite_gray_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_glazed_terracotta",
+    "carried_textures": "bpt_gray_glazed_terracotta"
+  },
+  "botanypotstiers:elite_gray_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_glazed_terracotta",
+    "carried_textures": "bpt_gray_glazed_terracotta"
+  },
+  "botanypotstiers:elite_gray_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_concrete",
+    "carried_textures": "bpt_gray_concrete"
+  },
+  "botanypotstiers:elite_gray_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_concrete",
+    "carried_textures": "bpt_gray_concrete"
+  },
+  "botanypotstiers:elite_gray_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_concrete",
+    "carried_textures": "bpt_gray_concrete"
+  },
+  "botanypotstiers:elite_green_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_terracotta",
+    "carried_textures": "bpt_green_terracotta"
+  },
+  "botanypotstiers:elite_green_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_terracotta",
+    "carried_textures": "bpt_green_terracotta"
+  },
+  "botanypotstiers:elite_green_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_terracotta",
+    "carried_textures": "bpt_green_terracotta"
+  },
+  "botanypotstiers:elite_green_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_glazed_terracotta",
+    "carried_textures": "bpt_green_glazed_terracotta"
+  },
+  "botanypotstiers:elite_green_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_glazed_terracotta",
+    "carried_textures": "bpt_green_glazed_terracotta"
+  },
+  "botanypotstiers:elite_green_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_glazed_terracotta",
+    "carried_textures": "bpt_green_glazed_terracotta"
+  },
+  "botanypotstiers:elite_green_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_concrete",
+    "carried_textures": "bpt_green_concrete"
+  },
+  "botanypotstiers:elite_green_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_concrete",
+    "carried_textures": "bpt_green_concrete"
+  },
+  "botanypotstiers:elite_green_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_concrete",
+    "carried_textures": "bpt_green_concrete"
+  },
+  "botanypotstiers:elite_light_blue_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_terracotta",
+    "carried_textures": "bpt_light_blue_terracotta"
+  },
+  "botanypotstiers:elite_light_blue_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_terracotta",
+    "carried_textures": "bpt_light_blue_terracotta"
+  },
+  "botanypotstiers:elite_light_blue_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_terracotta",
+    "carried_textures": "bpt_light_blue_terracotta"
+  },
+  "botanypotstiers:elite_light_blue_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_glazed_terracotta",
+    "carried_textures": "bpt_light_blue_glazed_terracotta"
+  },
+  "botanypotstiers:elite_light_blue_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_glazed_terracotta",
+    "carried_textures": "bpt_light_blue_glazed_terracotta"
+  },
+  "botanypotstiers:elite_light_blue_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_glazed_terracotta",
+    "carried_textures": "bpt_light_blue_glazed_terracotta"
+  },
+  "botanypotstiers:elite_light_blue_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_concrete",
+    "carried_textures": "bpt_light_blue_concrete"
+  },
+  "botanypotstiers:elite_light_blue_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_concrete",
+    "carried_textures": "bpt_light_blue_concrete"
+  },
+  "botanypotstiers:elite_light_blue_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_concrete",
+    "carried_textures": "bpt_light_blue_concrete"
+  },
+  "botanypotstiers:elite_light_gray_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_terracotta",
+    "carried_textures": "bpt_light_gray_terracotta"
+  },
+  "botanypotstiers:elite_light_gray_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_terracotta",
+    "carried_textures": "bpt_light_gray_terracotta"
+  },
+  "botanypotstiers:elite_light_gray_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_terracotta",
+    "carried_textures": "bpt_light_gray_terracotta"
+  },
+  "botanypotstiers:elite_light_gray_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_glazed_terracotta",
+    "carried_textures": "bpt_light_gray_glazed_terracotta"
+  },
+  "botanypotstiers:elite_light_gray_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_glazed_terracotta",
+    "carried_textures": "bpt_light_gray_glazed_terracotta"
+  },
+  "botanypotstiers:elite_light_gray_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_glazed_terracotta",
+    "carried_textures": "bpt_light_gray_glazed_terracotta"
+  },
+  "botanypotstiers:elite_light_gray_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_concrete",
+    "carried_textures": "bpt_light_gray_concrete"
+  },
+  "botanypotstiers:elite_light_gray_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_concrete",
+    "carried_textures": "bpt_light_gray_concrete"
+  },
+  "botanypotstiers:elite_light_gray_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_concrete",
+    "carried_textures": "bpt_light_gray_concrete"
+  },
+  "botanypotstiers:elite_lime_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_terracotta",
+    "carried_textures": "bpt_lime_terracotta"
+  },
+  "botanypotstiers:elite_lime_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_terracotta",
+    "carried_textures": "bpt_lime_terracotta"
+  },
+  "botanypotstiers:elite_lime_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_terracotta",
+    "carried_textures": "bpt_lime_terracotta"
+  },
+  "botanypotstiers:elite_lime_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_glazed_terracotta",
+    "carried_textures": "bpt_lime_glazed_terracotta"
+  },
+  "botanypotstiers:elite_lime_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_glazed_terracotta",
+    "carried_textures": "bpt_lime_glazed_terracotta"
+  },
+  "botanypotstiers:elite_lime_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_glazed_terracotta",
+    "carried_textures": "bpt_lime_glazed_terracotta"
+  },
+  "botanypotstiers:elite_lime_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_concrete",
+    "carried_textures": "bpt_lime_concrete"
+  },
+  "botanypotstiers:elite_lime_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_concrete",
+    "carried_textures": "bpt_lime_concrete"
+  },
+  "botanypotstiers:elite_lime_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_concrete",
+    "carried_textures": "bpt_lime_concrete"
+  },
+  "botanypotstiers:elite_magenta_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_terracotta",
+    "carried_textures": "bpt_magenta_terracotta"
+  },
+  "botanypotstiers:elite_magenta_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_terracotta",
+    "carried_textures": "bpt_magenta_terracotta"
+  },
+  "botanypotstiers:elite_magenta_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_terracotta",
+    "carried_textures": "bpt_magenta_terracotta"
+  },
+  "botanypotstiers:elite_magenta_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_glazed_terracotta",
+    "carried_textures": "bpt_magenta_glazed_terracotta"
+  },
+  "botanypotstiers:elite_magenta_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_glazed_terracotta",
+    "carried_textures": "bpt_magenta_glazed_terracotta"
+  },
+  "botanypotstiers:elite_magenta_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_glazed_terracotta",
+    "carried_textures": "bpt_magenta_glazed_terracotta"
+  },
+  "botanypotstiers:elite_magenta_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_concrete",
+    "carried_textures": "bpt_magenta_concrete"
+  },
+  "botanypotstiers:elite_magenta_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_concrete",
+    "carried_textures": "bpt_magenta_concrete"
+  },
+  "botanypotstiers:elite_magenta_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_concrete",
+    "carried_textures": "bpt_magenta_concrete"
+  },
+  "botanypotstiers:elite_orange_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_terracotta",
+    "carried_textures": "bpt_orange_terracotta"
+  },
+  "botanypotstiers:elite_orange_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_terracotta",
+    "carried_textures": "bpt_orange_terracotta"
+  },
+  "botanypotstiers:elite_orange_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_terracotta",
+    "carried_textures": "bpt_orange_terracotta"
+  },
+  "botanypotstiers:elite_orange_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_glazed_terracotta",
+    "carried_textures": "bpt_orange_glazed_terracotta"
+  },
+  "botanypotstiers:elite_orange_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_glazed_terracotta",
+    "carried_textures": "bpt_orange_glazed_terracotta"
+  },
+  "botanypotstiers:elite_orange_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_glazed_terracotta",
+    "carried_textures": "bpt_orange_glazed_terracotta"
+  },
+  "botanypotstiers:elite_orange_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_concrete",
+    "carried_textures": "bpt_orange_concrete"
+  },
+  "botanypotstiers:elite_orange_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_concrete",
+    "carried_textures": "bpt_orange_concrete"
+  },
+  "botanypotstiers:elite_orange_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_concrete",
+    "carried_textures": "bpt_orange_concrete"
+  },
+  "botanypotstiers:elite_pink_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_terracotta",
+    "carried_textures": "bpt_pink_terracotta"
+  },
+  "botanypotstiers:elite_pink_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_terracotta",
+    "carried_textures": "bpt_pink_terracotta"
+  },
+  "botanypotstiers:elite_pink_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_terracotta",
+    "carried_textures": "bpt_pink_terracotta"
+  },
+  "botanypotstiers:elite_pink_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_glazed_terracotta",
+    "carried_textures": "bpt_pink_glazed_terracotta"
+  },
+  "botanypotstiers:elite_pink_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_glazed_terracotta",
+    "carried_textures": "bpt_pink_glazed_terracotta"
+  },
+  "botanypotstiers:elite_pink_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_glazed_terracotta",
+    "carried_textures": "bpt_pink_glazed_terracotta"
+  },
+  "botanypotstiers:elite_pink_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_concrete",
+    "carried_textures": "bpt_pink_concrete"
+  },
+  "botanypotstiers:elite_pink_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_concrete",
+    "carried_textures": "bpt_pink_concrete"
+  },
+  "botanypotstiers:elite_pink_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_concrete",
+    "carried_textures": "bpt_pink_concrete"
+  },
+  "botanypotstiers:elite_purple_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_terracotta",
+    "carried_textures": "bpt_purple_terracotta"
+  },
+  "botanypotstiers:elite_purple_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_terracotta",
+    "carried_textures": "bpt_purple_terracotta"
+  },
+  "botanypotstiers:elite_purple_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_terracotta",
+    "carried_textures": "bpt_purple_terracotta"
+  },
+  "botanypotstiers:elite_purple_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_glazed_terracotta",
+    "carried_textures": "bpt_purple_glazed_terracotta"
+  },
+  "botanypotstiers:elite_purple_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_glazed_terracotta",
+    "carried_textures": "bpt_purple_glazed_terracotta"
+  },
+  "botanypotstiers:elite_purple_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_glazed_terracotta",
+    "carried_textures": "bpt_purple_glazed_terracotta"
+  },
+  "botanypotstiers:elite_purple_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_concrete",
+    "carried_textures": "bpt_purple_concrete"
+  },
+  "botanypotstiers:elite_purple_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_concrete",
+    "carried_textures": "bpt_purple_concrete"
+  },
+  "botanypotstiers:elite_purple_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_concrete",
+    "carried_textures": "bpt_purple_concrete"
+  },
+  "botanypotstiers:elite_red_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_terracotta",
+    "carried_textures": "bpt_red_terracotta"
+  },
+  "botanypotstiers:elite_red_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_terracotta",
+    "carried_textures": "bpt_red_terracotta"
+  },
+  "botanypotstiers:elite_red_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_terracotta",
+    "carried_textures": "bpt_red_terracotta"
+  },
+  "botanypotstiers:elite_red_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_glazed_terracotta",
+    "carried_textures": "bpt_red_glazed_terracotta"
+  },
+  "botanypotstiers:elite_red_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_glazed_terracotta",
+    "carried_textures": "bpt_red_glazed_terracotta"
+  },
+  "botanypotstiers:elite_red_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_glazed_terracotta",
+    "carried_textures": "bpt_red_glazed_terracotta"
+  },
+  "botanypotstiers:elite_red_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_concrete",
+    "carried_textures": "bpt_red_concrete"
+  },
+  "botanypotstiers:elite_red_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_concrete",
+    "carried_textures": "bpt_red_concrete"
+  },
+  "botanypotstiers:elite_red_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_concrete",
+    "carried_textures": "bpt_red_concrete"
+  },
+  "botanypotstiers:elite_white_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_terracotta",
+    "carried_textures": "bpt_white_terracotta"
+  },
+  "botanypotstiers:elite_white_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_terracotta",
+    "carried_textures": "bpt_white_terracotta"
+  },
+  "botanypotstiers:elite_white_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_terracotta",
+    "carried_textures": "bpt_white_terracotta"
+  },
+  "botanypotstiers:elite_white_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_glazed_terracotta",
+    "carried_textures": "bpt_white_glazed_terracotta"
+  },
+  "botanypotstiers:elite_white_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_glazed_terracotta",
+    "carried_textures": "bpt_white_glazed_terracotta"
+  },
+  "botanypotstiers:elite_white_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_glazed_terracotta",
+    "carried_textures": "bpt_white_glazed_terracotta"
+  },
+  "botanypotstiers:elite_white_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_concrete",
+    "carried_textures": "bpt_white_concrete"
+  },
+  "botanypotstiers:elite_white_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_concrete",
+    "carried_textures": "bpt_white_concrete"
+  },
+  "botanypotstiers:elite_white_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_concrete",
+    "carried_textures": "bpt_white_concrete"
+  },
+  "botanypotstiers:elite_yellow_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_terracotta",
+    "carried_textures": "bpt_yellow_terracotta"
+  },
+  "botanypotstiers:elite_yellow_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_terracotta",
+    "carried_textures": "bpt_yellow_terracotta"
+  },
+  "botanypotstiers:elite_yellow_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_terracotta",
+    "carried_textures": "bpt_yellow_terracotta"
+  },
+  "botanypotstiers:elite_yellow_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_glazed_terracotta",
+    "carried_textures": "bpt_yellow_glazed_terracotta"
+  },
+  "botanypotstiers:elite_yellow_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_glazed_terracotta",
+    "carried_textures": "bpt_yellow_glazed_terracotta"
+  },
+  "botanypotstiers:elite_yellow_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_glazed_terracotta",
+    "carried_textures": "bpt_yellow_glazed_terracotta"
+  },
+  "botanypotstiers:elite_yellow_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_concrete",
+    "carried_textures": "bpt_yellow_concrete"
+  },
+  "botanypotstiers:elite_yellow_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_concrete",
+    "carried_textures": "bpt_yellow_concrete"
+  },
+  "botanypotstiers:elite_yellow_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_concrete",
+    "carried_textures": "bpt_yellow_concrete"
+  },
+  "botanypotstiers:elite_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_bricks",
+    "carried_textures": "bpt_bricks"
+  },
+  "botanypotstiers:elite_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_bricks",
+    "carried_textures": "bpt_bricks"
+  },
+  "botanypotstiers:elite_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_bricks",
+    "carried_textures": "bpt_bricks"
+  },
+  "botanypotstiers:elite_stone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_stone_bricks",
+    "carried_textures": "bpt_stone_bricks"
+  },
+  "botanypotstiers:elite_stone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_stone_bricks",
+    "carried_textures": "bpt_stone_bricks"
+  },
+  "botanypotstiers:elite_stone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_stone_bricks",
+    "carried_textures": "bpt_stone_bricks"
+  },
+  "botanypotstiers:elite_mossy_stone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mossy_stone_bricks",
+    "carried_textures": "bpt_mossy_stone_bricks"
+  },
+  "botanypotstiers:elite_mossy_stone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mossy_stone_bricks",
+    "carried_textures": "bpt_mossy_stone_bricks"
+  },
+  "botanypotstiers:elite_mossy_stone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mossy_stone_bricks",
+    "carried_textures": "bpt_mossy_stone_bricks"
+  },
+  "botanypotstiers:elite_deepslate_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_deepslate_bricks",
+    "carried_textures": "bpt_deepslate_bricks"
+  },
+  "botanypotstiers:elite_deepslate_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_deepslate_bricks",
+    "carried_textures": "bpt_deepslate_bricks"
+  },
+  "botanypotstiers:elite_deepslate_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_deepslate_bricks",
+    "carried_textures": "bpt_deepslate_bricks"
+  },
+  "botanypotstiers:elite_tuff_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_tuff_bricks",
+    "carried_textures": "bpt_tuff_bricks"
+  },
+  "botanypotstiers:elite_tuff_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_tuff_bricks",
+    "carried_textures": "bpt_tuff_bricks"
+  },
+  "botanypotstiers:elite_tuff_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_tuff_bricks",
+    "carried_textures": "bpt_tuff_bricks"
+  },
+  "botanypotstiers:elite_mud_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mud_bricks",
+    "carried_textures": "bpt_mud_bricks"
+  },
+  "botanypotstiers:elite_mud_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mud_bricks",
+    "carried_textures": "bpt_mud_bricks"
+  },
+  "botanypotstiers:elite_mud_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mud_bricks",
+    "carried_textures": "bpt_mud_bricks"
+  },
+  "botanypotstiers:elite_prismarine_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_prismarine_bricks",
+    "carried_textures": "bpt_prismarine_bricks"
+  },
+  "botanypotstiers:elite_prismarine_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_prismarine_bricks",
+    "carried_textures": "bpt_prismarine_bricks"
+  },
+  "botanypotstiers:elite_prismarine_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_prismarine_bricks",
+    "carried_textures": "bpt_prismarine_bricks"
+  },
+  "botanypotstiers:elite_nether_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_nether_bricks",
+    "carried_textures": "bpt_nether_bricks"
+  },
+  "botanypotstiers:elite_nether_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_nether_bricks",
+    "carried_textures": "bpt_nether_bricks"
+  },
+  "botanypotstiers:elite_nether_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_nether_bricks",
+    "carried_textures": "bpt_nether_bricks"
+  },
+  "botanypotstiers:elite_red_nether_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_nether_bricks",
+    "carried_textures": "bpt_red_nether_bricks"
+  },
+  "botanypotstiers:elite_red_nether_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_nether_bricks",
+    "carried_textures": "bpt_red_nether_bricks"
+  },
+  "botanypotstiers:elite_red_nether_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_nether_bricks",
+    "carried_textures": "bpt_red_nether_bricks"
+  },
+  "botanypotstiers:elite_polished_blackstone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_polished_blackstone_bricks",
+    "carried_textures": "bpt_polished_blackstone_bricks"
+  },
+  "botanypotstiers:elite_polished_blackstone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_polished_blackstone_bricks",
+    "carried_textures": "bpt_polished_blackstone_bricks"
+  },
+  "botanypotstiers:elite_polished_blackstone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_polished_blackstone_bricks",
+    "carried_textures": "bpt_polished_blackstone_bricks"
+  },
+  "botanypotstiers:elite_end_stone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_end_stone_bricks",
+    "carried_textures": "bpt_end_stone_bricks"
+  },
+  "botanypotstiers:elite_end_stone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_end_stone_bricks",
+    "carried_textures": "bpt_end_stone_bricks"
+  },
+  "botanypotstiers:elite_end_stone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_end_stone_bricks",
+    "carried_textures": "bpt_end_stone_bricks"
+  },
+  "botanypotstiers:elite_quartz_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_quartz_bricks",
+    "carried_textures": "bpt_quartz_bricks"
+  },
+  "botanypotstiers:elite_quartz_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_quartz_bricks",
+    "carried_textures": "bpt_quartz_bricks"
+  },
+  "botanypotstiers:elite_quartz_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_quartz_bricks",
+    "carried_textures": "bpt_quartz_bricks"
+  },
+  "botanypotstiers:ultra_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_terracotta",
+    "carried_textures": "bpt_terracotta"
+  },
+  "botanypotstiers:ultra_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_terracotta",
+    "carried_textures": "bpt_terracotta"
+  },
+  "botanypotstiers:ultra_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_terracotta",
+    "carried_textures": "bpt_terracotta"
+  },
+  "botanypotstiers:ultra_black_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_terracotta",
+    "carried_textures": "bpt_black_terracotta"
+  },
+  "botanypotstiers:ultra_black_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_terracotta",
+    "carried_textures": "bpt_black_terracotta"
+  },
+  "botanypotstiers:ultra_black_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_terracotta",
+    "carried_textures": "bpt_black_terracotta"
+  },
+  "botanypotstiers:ultra_black_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_glazed_terracotta",
+    "carried_textures": "bpt_black_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_black_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_glazed_terracotta",
+    "carried_textures": "bpt_black_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_black_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_glazed_terracotta",
+    "carried_textures": "bpt_black_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_black_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_concrete",
+    "carried_textures": "bpt_black_concrete"
+  },
+  "botanypotstiers:ultra_black_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_concrete",
+    "carried_textures": "bpt_black_concrete"
+  },
+  "botanypotstiers:ultra_black_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_concrete",
+    "carried_textures": "bpt_black_concrete"
+  },
+  "botanypotstiers:ultra_blue_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_terracotta",
+    "carried_textures": "bpt_blue_terracotta"
+  },
+  "botanypotstiers:ultra_blue_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_terracotta",
+    "carried_textures": "bpt_blue_terracotta"
+  },
+  "botanypotstiers:ultra_blue_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_terracotta",
+    "carried_textures": "bpt_blue_terracotta"
+  },
+  "botanypotstiers:ultra_blue_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_glazed_terracotta",
+    "carried_textures": "bpt_blue_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_blue_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_glazed_terracotta",
+    "carried_textures": "bpt_blue_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_blue_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_glazed_terracotta",
+    "carried_textures": "bpt_blue_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_blue_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_concrete",
+    "carried_textures": "bpt_blue_concrete"
+  },
+  "botanypotstiers:ultra_blue_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_concrete",
+    "carried_textures": "bpt_blue_concrete"
+  },
+  "botanypotstiers:ultra_blue_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_concrete",
+    "carried_textures": "bpt_blue_concrete"
+  },
+  "botanypotstiers:ultra_brown_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_terracotta",
+    "carried_textures": "bpt_brown_terracotta"
+  },
+  "botanypotstiers:ultra_brown_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_terracotta",
+    "carried_textures": "bpt_brown_terracotta"
+  },
+  "botanypotstiers:ultra_brown_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_terracotta",
+    "carried_textures": "bpt_brown_terracotta"
+  },
+  "botanypotstiers:ultra_brown_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_glazed_terracotta",
+    "carried_textures": "bpt_brown_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_brown_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_glazed_terracotta",
+    "carried_textures": "bpt_brown_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_brown_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_glazed_terracotta",
+    "carried_textures": "bpt_brown_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_brown_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_concrete",
+    "carried_textures": "bpt_brown_concrete"
+  },
+  "botanypotstiers:ultra_brown_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_concrete",
+    "carried_textures": "bpt_brown_concrete"
+  },
+  "botanypotstiers:ultra_brown_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_concrete",
+    "carried_textures": "bpt_brown_concrete"
+  },
+  "botanypotstiers:ultra_cyan_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_terracotta",
+    "carried_textures": "bpt_cyan_terracotta"
+  },
+  "botanypotstiers:ultra_cyan_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_terracotta",
+    "carried_textures": "bpt_cyan_terracotta"
+  },
+  "botanypotstiers:ultra_cyan_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_terracotta",
+    "carried_textures": "bpt_cyan_terracotta"
+  },
+  "botanypotstiers:ultra_cyan_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_glazed_terracotta",
+    "carried_textures": "bpt_cyan_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_cyan_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_glazed_terracotta",
+    "carried_textures": "bpt_cyan_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_cyan_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_glazed_terracotta",
+    "carried_textures": "bpt_cyan_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_cyan_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_concrete",
+    "carried_textures": "bpt_cyan_concrete"
+  },
+  "botanypotstiers:ultra_cyan_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_concrete",
+    "carried_textures": "bpt_cyan_concrete"
+  },
+  "botanypotstiers:ultra_cyan_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_concrete",
+    "carried_textures": "bpt_cyan_concrete"
+  },
+  "botanypotstiers:ultra_gray_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_terracotta",
+    "carried_textures": "bpt_gray_terracotta"
+  },
+  "botanypotstiers:ultra_gray_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_terracotta",
+    "carried_textures": "bpt_gray_terracotta"
+  },
+  "botanypotstiers:ultra_gray_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_terracotta",
+    "carried_textures": "bpt_gray_terracotta"
+  },
+  "botanypotstiers:ultra_gray_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_glazed_terracotta",
+    "carried_textures": "bpt_gray_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_gray_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_glazed_terracotta",
+    "carried_textures": "bpt_gray_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_gray_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_glazed_terracotta",
+    "carried_textures": "bpt_gray_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_gray_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_concrete",
+    "carried_textures": "bpt_gray_concrete"
+  },
+  "botanypotstiers:ultra_gray_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_concrete",
+    "carried_textures": "bpt_gray_concrete"
+  },
+  "botanypotstiers:ultra_gray_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_concrete",
+    "carried_textures": "bpt_gray_concrete"
+  },
+  "botanypotstiers:ultra_green_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_terracotta",
+    "carried_textures": "bpt_green_terracotta"
+  },
+  "botanypotstiers:ultra_green_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_terracotta",
+    "carried_textures": "bpt_green_terracotta"
+  },
+  "botanypotstiers:ultra_green_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_terracotta",
+    "carried_textures": "bpt_green_terracotta"
+  },
+  "botanypotstiers:ultra_green_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_glazed_terracotta",
+    "carried_textures": "bpt_green_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_green_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_glazed_terracotta",
+    "carried_textures": "bpt_green_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_green_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_glazed_terracotta",
+    "carried_textures": "bpt_green_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_green_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_concrete",
+    "carried_textures": "bpt_green_concrete"
+  },
+  "botanypotstiers:ultra_green_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_concrete",
+    "carried_textures": "bpt_green_concrete"
+  },
+  "botanypotstiers:ultra_green_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_concrete",
+    "carried_textures": "bpt_green_concrete"
+  },
+  "botanypotstiers:ultra_light_blue_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_terracotta",
+    "carried_textures": "bpt_light_blue_terracotta"
+  },
+  "botanypotstiers:ultra_light_blue_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_terracotta",
+    "carried_textures": "bpt_light_blue_terracotta"
+  },
+  "botanypotstiers:ultra_light_blue_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_terracotta",
+    "carried_textures": "bpt_light_blue_terracotta"
+  },
+  "botanypotstiers:ultra_light_blue_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_glazed_terracotta",
+    "carried_textures": "bpt_light_blue_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_light_blue_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_glazed_terracotta",
+    "carried_textures": "bpt_light_blue_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_light_blue_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_glazed_terracotta",
+    "carried_textures": "bpt_light_blue_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_light_blue_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_concrete",
+    "carried_textures": "bpt_light_blue_concrete"
+  },
+  "botanypotstiers:ultra_light_blue_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_concrete",
+    "carried_textures": "bpt_light_blue_concrete"
+  },
+  "botanypotstiers:ultra_light_blue_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_concrete",
+    "carried_textures": "bpt_light_blue_concrete"
+  },
+  "botanypotstiers:ultra_light_gray_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_terracotta",
+    "carried_textures": "bpt_light_gray_terracotta"
+  },
+  "botanypotstiers:ultra_light_gray_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_terracotta",
+    "carried_textures": "bpt_light_gray_terracotta"
+  },
+  "botanypotstiers:ultra_light_gray_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_terracotta",
+    "carried_textures": "bpt_light_gray_terracotta"
+  },
+  "botanypotstiers:ultra_light_gray_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_glazed_terracotta",
+    "carried_textures": "bpt_light_gray_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_light_gray_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_glazed_terracotta",
+    "carried_textures": "bpt_light_gray_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_light_gray_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_glazed_terracotta",
+    "carried_textures": "bpt_light_gray_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_light_gray_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_concrete",
+    "carried_textures": "bpt_light_gray_concrete"
+  },
+  "botanypotstiers:ultra_light_gray_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_concrete",
+    "carried_textures": "bpt_light_gray_concrete"
+  },
+  "botanypotstiers:ultra_light_gray_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_concrete",
+    "carried_textures": "bpt_light_gray_concrete"
+  },
+  "botanypotstiers:ultra_lime_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_terracotta",
+    "carried_textures": "bpt_lime_terracotta"
+  },
+  "botanypotstiers:ultra_lime_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_terracotta",
+    "carried_textures": "bpt_lime_terracotta"
+  },
+  "botanypotstiers:ultra_lime_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_terracotta",
+    "carried_textures": "bpt_lime_terracotta"
+  },
+  "botanypotstiers:ultra_lime_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_glazed_terracotta",
+    "carried_textures": "bpt_lime_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_lime_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_glazed_terracotta",
+    "carried_textures": "bpt_lime_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_lime_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_glazed_terracotta",
+    "carried_textures": "bpt_lime_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_lime_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_concrete",
+    "carried_textures": "bpt_lime_concrete"
+  },
+  "botanypotstiers:ultra_lime_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_concrete",
+    "carried_textures": "bpt_lime_concrete"
+  },
+  "botanypotstiers:ultra_lime_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_concrete",
+    "carried_textures": "bpt_lime_concrete"
+  },
+  "botanypotstiers:ultra_magenta_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_terracotta",
+    "carried_textures": "bpt_magenta_terracotta"
+  },
+  "botanypotstiers:ultra_magenta_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_terracotta",
+    "carried_textures": "bpt_magenta_terracotta"
+  },
+  "botanypotstiers:ultra_magenta_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_terracotta",
+    "carried_textures": "bpt_magenta_terracotta"
+  },
+  "botanypotstiers:ultra_magenta_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_glazed_terracotta",
+    "carried_textures": "bpt_magenta_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_magenta_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_glazed_terracotta",
+    "carried_textures": "bpt_magenta_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_magenta_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_glazed_terracotta",
+    "carried_textures": "bpt_magenta_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_magenta_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_concrete",
+    "carried_textures": "bpt_magenta_concrete"
+  },
+  "botanypotstiers:ultra_magenta_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_concrete",
+    "carried_textures": "bpt_magenta_concrete"
+  },
+  "botanypotstiers:ultra_magenta_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_concrete",
+    "carried_textures": "bpt_magenta_concrete"
+  },
+  "botanypotstiers:ultra_orange_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_terracotta",
+    "carried_textures": "bpt_orange_terracotta"
+  },
+  "botanypotstiers:ultra_orange_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_terracotta",
+    "carried_textures": "bpt_orange_terracotta"
+  },
+  "botanypotstiers:ultra_orange_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_terracotta",
+    "carried_textures": "bpt_orange_terracotta"
+  },
+  "botanypotstiers:ultra_orange_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_glazed_terracotta",
+    "carried_textures": "bpt_orange_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_orange_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_glazed_terracotta",
+    "carried_textures": "bpt_orange_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_orange_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_glazed_terracotta",
+    "carried_textures": "bpt_orange_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_orange_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_concrete",
+    "carried_textures": "bpt_orange_concrete"
+  },
+  "botanypotstiers:ultra_orange_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_concrete",
+    "carried_textures": "bpt_orange_concrete"
+  },
+  "botanypotstiers:ultra_orange_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_concrete",
+    "carried_textures": "bpt_orange_concrete"
+  },
+  "botanypotstiers:ultra_pink_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_terracotta",
+    "carried_textures": "bpt_pink_terracotta"
+  },
+  "botanypotstiers:ultra_pink_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_terracotta",
+    "carried_textures": "bpt_pink_terracotta"
+  },
+  "botanypotstiers:ultra_pink_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_terracotta",
+    "carried_textures": "bpt_pink_terracotta"
+  },
+  "botanypotstiers:ultra_pink_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_glazed_terracotta",
+    "carried_textures": "bpt_pink_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_pink_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_glazed_terracotta",
+    "carried_textures": "bpt_pink_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_pink_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_glazed_terracotta",
+    "carried_textures": "bpt_pink_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_pink_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_concrete",
+    "carried_textures": "bpt_pink_concrete"
+  },
+  "botanypotstiers:ultra_pink_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_concrete",
+    "carried_textures": "bpt_pink_concrete"
+  },
+  "botanypotstiers:ultra_pink_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_concrete",
+    "carried_textures": "bpt_pink_concrete"
+  },
+  "botanypotstiers:ultra_purple_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_terracotta",
+    "carried_textures": "bpt_purple_terracotta"
+  },
+  "botanypotstiers:ultra_purple_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_terracotta",
+    "carried_textures": "bpt_purple_terracotta"
+  },
+  "botanypotstiers:ultra_purple_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_terracotta",
+    "carried_textures": "bpt_purple_terracotta"
+  },
+  "botanypotstiers:ultra_purple_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_glazed_terracotta",
+    "carried_textures": "bpt_purple_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_purple_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_glazed_terracotta",
+    "carried_textures": "bpt_purple_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_purple_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_glazed_terracotta",
+    "carried_textures": "bpt_purple_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_purple_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_concrete",
+    "carried_textures": "bpt_purple_concrete"
+  },
+  "botanypotstiers:ultra_purple_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_concrete",
+    "carried_textures": "bpt_purple_concrete"
+  },
+  "botanypotstiers:ultra_purple_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_concrete",
+    "carried_textures": "bpt_purple_concrete"
+  },
+  "botanypotstiers:ultra_red_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_terracotta",
+    "carried_textures": "bpt_red_terracotta"
+  },
+  "botanypotstiers:ultra_red_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_terracotta",
+    "carried_textures": "bpt_red_terracotta"
+  },
+  "botanypotstiers:ultra_red_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_terracotta",
+    "carried_textures": "bpt_red_terracotta"
+  },
+  "botanypotstiers:ultra_red_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_glazed_terracotta",
+    "carried_textures": "bpt_red_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_red_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_glazed_terracotta",
+    "carried_textures": "bpt_red_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_red_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_glazed_terracotta",
+    "carried_textures": "bpt_red_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_red_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_concrete",
+    "carried_textures": "bpt_red_concrete"
+  },
+  "botanypotstiers:ultra_red_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_concrete",
+    "carried_textures": "bpt_red_concrete"
+  },
+  "botanypotstiers:ultra_red_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_concrete",
+    "carried_textures": "bpt_red_concrete"
+  },
+  "botanypotstiers:ultra_white_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_terracotta",
+    "carried_textures": "bpt_white_terracotta"
+  },
+  "botanypotstiers:ultra_white_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_terracotta",
+    "carried_textures": "bpt_white_terracotta"
+  },
+  "botanypotstiers:ultra_white_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_terracotta",
+    "carried_textures": "bpt_white_terracotta"
+  },
+  "botanypotstiers:ultra_white_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_glazed_terracotta",
+    "carried_textures": "bpt_white_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_white_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_glazed_terracotta",
+    "carried_textures": "bpt_white_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_white_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_glazed_terracotta",
+    "carried_textures": "bpt_white_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_white_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_concrete",
+    "carried_textures": "bpt_white_concrete"
+  },
+  "botanypotstiers:ultra_white_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_concrete",
+    "carried_textures": "bpt_white_concrete"
+  },
+  "botanypotstiers:ultra_white_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_concrete",
+    "carried_textures": "bpt_white_concrete"
+  },
+  "botanypotstiers:ultra_yellow_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_terracotta",
+    "carried_textures": "bpt_yellow_terracotta"
+  },
+  "botanypotstiers:ultra_yellow_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_terracotta",
+    "carried_textures": "bpt_yellow_terracotta"
+  },
+  "botanypotstiers:ultra_yellow_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_terracotta",
+    "carried_textures": "bpt_yellow_terracotta"
+  },
+  "botanypotstiers:ultra_yellow_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_glazed_terracotta",
+    "carried_textures": "bpt_yellow_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_yellow_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_glazed_terracotta",
+    "carried_textures": "bpt_yellow_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_yellow_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_glazed_terracotta",
+    "carried_textures": "bpt_yellow_glazed_terracotta"
+  },
+  "botanypotstiers:ultra_yellow_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_concrete",
+    "carried_textures": "bpt_yellow_concrete"
+  },
+  "botanypotstiers:ultra_yellow_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_concrete",
+    "carried_textures": "bpt_yellow_concrete"
+  },
+  "botanypotstiers:ultra_yellow_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_concrete",
+    "carried_textures": "bpt_yellow_concrete"
+  },
+  "botanypotstiers:ultra_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_bricks",
+    "carried_textures": "bpt_bricks"
+  },
+  "botanypotstiers:ultra_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_bricks",
+    "carried_textures": "bpt_bricks"
+  },
+  "botanypotstiers:ultra_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_bricks",
+    "carried_textures": "bpt_bricks"
+  },
+  "botanypotstiers:ultra_stone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_stone_bricks",
+    "carried_textures": "bpt_stone_bricks"
+  },
+  "botanypotstiers:ultra_stone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_stone_bricks",
+    "carried_textures": "bpt_stone_bricks"
+  },
+  "botanypotstiers:ultra_stone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_stone_bricks",
+    "carried_textures": "bpt_stone_bricks"
+  },
+  "botanypotstiers:ultra_mossy_stone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mossy_stone_bricks",
+    "carried_textures": "bpt_mossy_stone_bricks"
+  },
+  "botanypotstiers:ultra_mossy_stone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mossy_stone_bricks",
+    "carried_textures": "bpt_mossy_stone_bricks"
+  },
+  "botanypotstiers:ultra_mossy_stone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mossy_stone_bricks",
+    "carried_textures": "bpt_mossy_stone_bricks"
+  },
+  "botanypotstiers:ultra_deepslate_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_deepslate_bricks",
+    "carried_textures": "bpt_deepslate_bricks"
+  },
+  "botanypotstiers:ultra_deepslate_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_deepslate_bricks",
+    "carried_textures": "bpt_deepslate_bricks"
+  },
+  "botanypotstiers:ultra_deepslate_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_deepslate_bricks",
+    "carried_textures": "bpt_deepslate_bricks"
+  },
+  "botanypotstiers:ultra_tuff_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_tuff_bricks",
+    "carried_textures": "bpt_tuff_bricks"
+  },
+  "botanypotstiers:ultra_tuff_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_tuff_bricks",
+    "carried_textures": "bpt_tuff_bricks"
+  },
+  "botanypotstiers:ultra_tuff_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_tuff_bricks",
+    "carried_textures": "bpt_tuff_bricks"
+  },
+  "botanypotstiers:ultra_mud_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mud_bricks",
+    "carried_textures": "bpt_mud_bricks"
+  },
+  "botanypotstiers:ultra_mud_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mud_bricks",
+    "carried_textures": "bpt_mud_bricks"
+  },
+  "botanypotstiers:ultra_mud_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mud_bricks",
+    "carried_textures": "bpt_mud_bricks"
+  },
+  "botanypotstiers:ultra_prismarine_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_prismarine_bricks",
+    "carried_textures": "bpt_prismarine_bricks"
+  },
+  "botanypotstiers:ultra_prismarine_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_prismarine_bricks",
+    "carried_textures": "bpt_prismarine_bricks"
+  },
+  "botanypotstiers:ultra_prismarine_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_prismarine_bricks",
+    "carried_textures": "bpt_prismarine_bricks"
+  },
+  "botanypotstiers:ultra_nether_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_nether_bricks",
+    "carried_textures": "bpt_nether_bricks"
+  },
+  "botanypotstiers:ultra_nether_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_nether_bricks",
+    "carried_textures": "bpt_nether_bricks"
+  },
+  "botanypotstiers:ultra_nether_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_nether_bricks",
+    "carried_textures": "bpt_nether_bricks"
+  },
+  "botanypotstiers:ultra_red_nether_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_nether_bricks",
+    "carried_textures": "bpt_red_nether_bricks"
+  },
+  "botanypotstiers:ultra_red_nether_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_nether_bricks",
+    "carried_textures": "bpt_red_nether_bricks"
+  },
+  "botanypotstiers:ultra_red_nether_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_nether_bricks",
+    "carried_textures": "bpt_red_nether_bricks"
+  },
+  "botanypotstiers:ultra_polished_blackstone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_polished_blackstone_bricks",
+    "carried_textures": "bpt_polished_blackstone_bricks"
+  },
+  "botanypotstiers:ultra_polished_blackstone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_polished_blackstone_bricks",
+    "carried_textures": "bpt_polished_blackstone_bricks"
+  },
+  "botanypotstiers:ultra_polished_blackstone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_polished_blackstone_bricks",
+    "carried_textures": "bpt_polished_blackstone_bricks"
+  },
+  "botanypotstiers:ultra_end_stone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_end_stone_bricks",
+    "carried_textures": "bpt_end_stone_bricks"
+  },
+  "botanypotstiers:ultra_end_stone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_end_stone_bricks",
+    "carried_textures": "bpt_end_stone_bricks"
+  },
+  "botanypotstiers:ultra_end_stone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_end_stone_bricks",
+    "carried_textures": "bpt_end_stone_bricks"
+  },
+  "botanypotstiers:ultra_quartz_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_quartz_bricks",
+    "carried_textures": "bpt_quartz_bricks"
+  },
+  "botanypotstiers:ultra_quartz_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_quartz_bricks",
+    "carried_textures": "bpt_quartz_bricks"
+  },
+  "botanypotstiers:ultra_quartz_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_quartz_bricks",
+    "carried_textures": "bpt_quartz_bricks"
+  },
+  "botanypotstiers:mega_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_terracotta",
+    "carried_textures": "bpt_terracotta"
+  },
+  "botanypotstiers:mega_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_terracotta",
+    "carried_textures": "bpt_terracotta"
+  },
+  "botanypotstiers:mega_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_terracotta",
+    "carried_textures": "bpt_terracotta"
+  },
+  "botanypotstiers:mega_black_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_terracotta",
+    "carried_textures": "bpt_black_terracotta"
+  },
+  "botanypotstiers:mega_black_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_terracotta",
+    "carried_textures": "bpt_black_terracotta"
+  },
+  "botanypotstiers:mega_black_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_terracotta",
+    "carried_textures": "bpt_black_terracotta"
+  },
+  "botanypotstiers:mega_black_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_glazed_terracotta",
+    "carried_textures": "bpt_black_glazed_terracotta"
+  },
+  "botanypotstiers:mega_black_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_glazed_terracotta",
+    "carried_textures": "bpt_black_glazed_terracotta"
+  },
+  "botanypotstiers:mega_black_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_glazed_terracotta",
+    "carried_textures": "bpt_black_glazed_terracotta"
+  },
+  "botanypotstiers:mega_black_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_concrete",
+    "carried_textures": "bpt_black_concrete"
+  },
+  "botanypotstiers:mega_black_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_concrete",
+    "carried_textures": "bpt_black_concrete"
+  },
+  "botanypotstiers:mega_black_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_black_concrete",
+    "carried_textures": "bpt_black_concrete"
+  },
+  "botanypotstiers:mega_blue_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_terracotta",
+    "carried_textures": "bpt_blue_terracotta"
+  },
+  "botanypotstiers:mega_blue_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_terracotta",
+    "carried_textures": "bpt_blue_terracotta"
+  },
+  "botanypotstiers:mega_blue_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_terracotta",
+    "carried_textures": "bpt_blue_terracotta"
+  },
+  "botanypotstiers:mega_blue_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_glazed_terracotta",
+    "carried_textures": "bpt_blue_glazed_terracotta"
+  },
+  "botanypotstiers:mega_blue_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_glazed_terracotta",
+    "carried_textures": "bpt_blue_glazed_terracotta"
+  },
+  "botanypotstiers:mega_blue_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_glazed_terracotta",
+    "carried_textures": "bpt_blue_glazed_terracotta"
+  },
+  "botanypotstiers:mega_blue_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_concrete",
+    "carried_textures": "bpt_blue_concrete"
+  },
+  "botanypotstiers:mega_blue_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_concrete",
+    "carried_textures": "bpt_blue_concrete"
+  },
+  "botanypotstiers:mega_blue_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_blue_concrete",
+    "carried_textures": "bpt_blue_concrete"
+  },
+  "botanypotstiers:mega_brown_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_terracotta",
+    "carried_textures": "bpt_brown_terracotta"
+  },
+  "botanypotstiers:mega_brown_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_terracotta",
+    "carried_textures": "bpt_brown_terracotta"
+  },
+  "botanypotstiers:mega_brown_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_terracotta",
+    "carried_textures": "bpt_brown_terracotta"
+  },
+  "botanypotstiers:mega_brown_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_glazed_terracotta",
+    "carried_textures": "bpt_brown_glazed_terracotta"
+  },
+  "botanypotstiers:mega_brown_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_glazed_terracotta",
+    "carried_textures": "bpt_brown_glazed_terracotta"
+  },
+  "botanypotstiers:mega_brown_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_glazed_terracotta",
+    "carried_textures": "bpt_brown_glazed_terracotta"
+  },
+  "botanypotstiers:mega_brown_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_concrete",
+    "carried_textures": "bpt_brown_concrete"
+  },
+  "botanypotstiers:mega_brown_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_concrete",
+    "carried_textures": "bpt_brown_concrete"
+  },
+  "botanypotstiers:mega_brown_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_brown_concrete",
+    "carried_textures": "bpt_brown_concrete"
+  },
+  "botanypotstiers:mega_cyan_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_terracotta",
+    "carried_textures": "bpt_cyan_terracotta"
+  },
+  "botanypotstiers:mega_cyan_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_terracotta",
+    "carried_textures": "bpt_cyan_terracotta"
+  },
+  "botanypotstiers:mega_cyan_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_terracotta",
+    "carried_textures": "bpt_cyan_terracotta"
+  },
+  "botanypotstiers:mega_cyan_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_glazed_terracotta",
+    "carried_textures": "bpt_cyan_glazed_terracotta"
+  },
+  "botanypotstiers:mega_cyan_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_glazed_terracotta",
+    "carried_textures": "bpt_cyan_glazed_terracotta"
+  },
+  "botanypotstiers:mega_cyan_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_glazed_terracotta",
+    "carried_textures": "bpt_cyan_glazed_terracotta"
+  },
+  "botanypotstiers:mega_cyan_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_concrete",
+    "carried_textures": "bpt_cyan_concrete"
+  },
+  "botanypotstiers:mega_cyan_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_concrete",
+    "carried_textures": "bpt_cyan_concrete"
+  },
+  "botanypotstiers:mega_cyan_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_cyan_concrete",
+    "carried_textures": "bpt_cyan_concrete"
+  },
+  "botanypotstiers:mega_gray_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_terracotta",
+    "carried_textures": "bpt_gray_terracotta"
+  },
+  "botanypotstiers:mega_gray_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_terracotta",
+    "carried_textures": "bpt_gray_terracotta"
+  },
+  "botanypotstiers:mega_gray_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_terracotta",
+    "carried_textures": "bpt_gray_terracotta"
+  },
+  "botanypotstiers:mega_gray_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_glazed_terracotta",
+    "carried_textures": "bpt_gray_glazed_terracotta"
+  },
+  "botanypotstiers:mega_gray_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_glazed_terracotta",
+    "carried_textures": "bpt_gray_glazed_terracotta"
+  },
+  "botanypotstiers:mega_gray_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_glazed_terracotta",
+    "carried_textures": "bpt_gray_glazed_terracotta"
+  },
+  "botanypotstiers:mega_gray_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_concrete",
+    "carried_textures": "bpt_gray_concrete"
+  },
+  "botanypotstiers:mega_gray_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_concrete",
+    "carried_textures": "bpt_gray_concrete"
+  },
+  "botanypotstiers:mega_gray_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_gray_concrete",
+    "carried_textures": "bpt_gray_concrete"
+  },
+  "botanypotstiers:mega_green_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_terracotta",
+    "carried_textures": "bpt_green_terracotta"
+  },
+  "botanypotstiers:mega_green_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_terracotta",
+    "carried_textures": "bpt_green_terracotta"
+  },
+  "botanypotstiers:mega_green_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_terracotta",
+    "carried_textures": "bpt_green_terracotta"
+  },
+  "botanypotstiers:mega_green_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_glazed_terracotta",
+    "carried_textures": "bpt_green_glazed_terracotta"
+  },
+  "botanypotstiers:mega_green_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_glazed_terracotta",
+    "carried_textures": "bpt_green_glazed_terracotta"
+  },
+  "botanypotstiers:mega_green_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_glazed_terracotta",
+    "carried_textures": "bpt_green_glazed_terracotta"
+  },
+  "botanypotstiers:mega_green_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_concrete",
+    "carried_textures": "bpt_green_concrete"
+  },
+  "botanypotstiers:mega_green_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_concrete",
+    "carried_textures": "bpt_green_concrete"
+  },
+  "botanypotstiers:mega_green_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_green_concrete",
+    "carried_textures": "bpt_green_concrete"
+  },
+  "botanypotstiers:mega_light_blue_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_terracotta",
+    "carried_textures": "bpt_light_blue_terracotta"
+  },
+  "botanypotstiers:mega_light_blue_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_terracotta",
+    "carried_textures": "bpt_light_blue_terracotta"
+  },
+  "botanypotstiers:mega_light_blue_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_terracotta",
+    "carried_textures": "bpt_light_blue_terracotta"
+  },
+  "botanypotstiers:mega_light_blue_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_glazed_terracotta",
+    "carried_textures": "bpt_light_blue_glazed_terracotta"
+  },
+  "botanypotstiers:mega_light_blue_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_glazed_terracotta",
+    "carried_textures": "bpt_light_blue_glazed_terracotta"
+  },
+  "botanypotstiers:mega_light_blue_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_glazed_terracotta",
+    "carried_textures": "bpt_light_blue_glazed_terracotta"
+  },
+  "botanypotstiers:mega_light_blue_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_concrete",
+    "carried_textures": "bpt_light_blue_concrete"
+  },
+  "botanypotstiers:mega_light_blue_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_concrete",
+    "carried_textures": "bpt_light_blue_concrete"
+  },
+  "botanypotstiers:mega_light_blue_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_blue_concrete",
+    "carried_textures": "bpt_light_blue_concrete"
+  },
+  "botanypotstiers:mega_light_gray_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_terracotta",
+    "carried_textures": "bpt_light_gray_terracotta"
+  },
+  "botanypotstiers:mega_light_gray_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_terracotta",
+    "carried_textures": "bpt_light_gray_terracotta"
+  },
+  "botanypotstiers:mega_light_gray_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_terracotta",
+    "carried_textures": "bpt_light_gray_terracotta"
+  },
+  "botanypotstiers:mega_light_gray_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_glazed_terracotta",
+    "carried_textures": "bpt_light_gray_glazed_terracotta"
+  },
+  "botanypotstiers:mega_light_gray_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_glazed_terracotta",
+    "carried_textures": "bpt_light_gray_glazed_terracotta"
+  },
+  "botanypotstiers:mega_light_gray_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_glazed_terracotta",
+    "carried_textures": "bpt_light_gray_glazed_terracotta"
+  },
+  "botanypotstiers:mega_light_gray_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_concrete",
+    "carried_textures": "bpt_light_gray_concrete"
+  },
+  "botanypotstiers:mega_light_gray_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_concrete",
+    "carried_textures": "bpt_light_gray_concrete"
+  },
+  "botanypotstiers:mega_light_gray_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_light_gray_concrete",
+    "carried_textures": "bpt_light_gray_concrete"
+  },
+  "botanypotstiers:mega_lime_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_terracotta",
+    "carried_textures": "bpt_lime_terracotta"
+  },
+  "botanypotstiers:mega_lime_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_terracotta",
+    "carried_textures": "bpt_lime_terracotta"
+  },
+  "botanypotstiers:mega_lime_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_terracotta",
+    "carried_textures": "bpt_lime_terracotta"
+  },
+  "botanypotstiers:mega_lime_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_glazed_terracotta",
+    "carried_textures": "bpt_lime_glazed_terracotta"
+  },
+  "botanypotstiers:mega_lime_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_glazed_terracotta",
+    "carried_textures": "bpt_lime_glazed_terracotta"
+  },
+  "botanypotstiers:mega_lime_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_glazed_terracotta",
+    "carried_textures": "bpt_lime_glazed_terracotta"
+  },
+  "botanypotstiers:mega_lime_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_concrete",
+    "carried_textures": "bpt_lime_concrete"
+  },
+  "botanypotstiers:mega_lime_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_concrete",
+    "carried_textures": "bpt_lime_concrete"
+  },
+  "botanypotstiers:mega_lime_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_lime_concrete",
+    "carried_textures": "bpt_lime_concrete"
+  },
+  "botanypotstiers:mega_magenta_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_terracotta",
+    "carried_textures": "bpt_magenta_terracotta"
+  },
+  "botanypotstiers:mega_magenta_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_terracotta",
+    "carried_textures": "bpt_magenta_terracotta"
+  },
+  "botanypotstiers:mega_magenta_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_terracotta",
+    "carried_textures": "bpt_magenta_terracotta"
+  },
+  "botanypotstiers:mega_magenta_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_glazed_terracotta",
+    "carried_textures": "bpt_magenta_glazed_terracotta"
+  },
+  "botanypotstiers:mega_magenta_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_glazed_terracotta",
+    "carried_textures": "bpt_magenta_glazed_terracotta"
+  },
+  "botanypotstiers:mega_magenta_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_glazed_terracotta",
+    "carried_textures": "bpt_magenta_glazed_terracotta"
+  },
+  "botanypotstiers:mega_magenta_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_concrete",
+    "carried_textures": "bpt_magenta_concrete"
+  },
+  "botanypotstiers:mega_magenta_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_concrete",
+    "carried_textures": "bpt_magenta_concrete"
+  },
+  "botanypotstiers:mega_magenta_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_magenta_concrete",
+    "carried_textures": "bpt_magenta_concrete"
+  },
+  "botanypotstiers:mega_orange_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_terracotta",
+    "carried_textures": "bpt_orange_terracotta"
+  },
+  "botanypotstiers:mega_orange_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_terracotta",
+    "carried_textures": "bpt_orange_terracotta"
+  },
+  "botanypotstiers:mega_orange_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_terracotta",
+    "carried_textures": "bpt_orange_terracotta"
+  },
+  "botanypotstiers:mega_orange_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_glazed_terracotta",
+    "carried_textures": "bpt_orange_glazed_terracotta"
+  },
+  "botanypotstiers:mega_orange_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_glazed_terracotta",
+    "carried_textures": "bpt_orange_glazed_terracotta"
+  },
+  "botanypotstiers:mega_orange_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_glazed_terracotta",
+    "carried_textures": "bpt_orange_glazed_terracotta"
+  },
+  "botanypotstiers:mega_orange_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_concrete",
+    "carried_textures": "bpt_orange_concrete"
+  },
+  "botanypotstiers:mega_orange_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_concrete",
+    "carried_textures": "bpt_orange_concrete"
+  },
+  "botanypotstiers:mega_orange_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_orange_concrete",
+    "carried_textures": "bpt_orange_concrete"
+  },
+  "botanypotstiers:mega_pink_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_terracotta",
+    "carried_textures": "bpt_pink_terracotta"
+  },
+  "botanypotstiers:mega_pink_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_terracotta",
+    "carried_textures": "bpt_pink_terracotta"
+  },
+  "botanypotstiers:mega_pink_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_terracotta",
+    "carried_textures": "bpt_pink_terracotta"
+  },
+  "botanypotstiers:mega_pink_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_glazed_terracotta",
+    "carried_textures": "bpt_pink_glazed_terracotta"
+  },
+  "botanypotstiers:mega_pink_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_glazed_terracotta",
+    "carried_textures": "bpt_pink_glazed_terracotta"
+  },
+  "botanypotstiers:mega_pink_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_glazed_terracotta",
+    "carried_textures": "bpt_pink_glazed_terracotta"
+  },
+  "botanypotstiers:mega_pink_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_concrete",
+    "carried_textures": "bpt_pink_concrete"
+  },
+  "botanypotstiers:mega_pink_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_concrete",
+    "carried_textures": "bpt_pink_concrete"
+  },
+  "botanypotstiers:mega_pink_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_pink_concrete",
+    "carried_textures": "bpt_pink_concrete"
+  },
+  "botanypotstiers:mega_purple_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_terracotta",
+    "carried_textures": "bpt_purple_terracotta"
+  },
+  "botanypotstiers:mega_purple_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_terracotta",
+    "carried_textures": "bpt_purple_terracotta"
+  },
+  "botanypotstiers:mega_purple_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_terracotta",
+    "carried_textures": "bpt_purple_terracotta"
+  },
+  "botanypotstiers:mega_purple_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_glazed_terracotta",
+    "carried_textures": "bpt_purple_glazed_terracotta"
+  },
+  "botanypotstiers:mega_purple_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_glazed_terracotta",
+    "carried_textures": "bpt_purple_glazed_terracotta"
+  },
+  "botanypotstiers:mega_purple_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_glazed_terracotta",
+    "carried_textures": "bpt_purple_glazed_terracotta"
+  },
+  "botanypotstiers:mega_purple_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_concrete",
+    "carried_textures": "bpt_purple_concrete"
+  },
+  "botanypotstiers:mega_purple_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_concrete",
+    "carried_textures": "bpt_purple_concrete"
+  },
+  "botanypotstiers:mega_purple_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_purple_concrete",
+    "carried_textures": "bpt_purple_concrete"
+  },
+  "botanypotstiers:mega_red_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_terracotta",
+    "carried_textures": "bpt_red_terracotta"
+  },
+  "botanypotstiers:mega_red_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_terracotta",
+    "carried_textures": "bpt_red_terracotta"
+  },
+  "botanypotstiers:mega_red_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_terracotta",
+    "carried_textures": "bpt_red_terracotta"
+  },
+  "botanypotstiers:mega_red_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_glazed_terracotta",
+    "carried_textures": "bpt_red_glazed_terracotta"
+  },
+  "botanypotstiers:mega_red_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_glazed_terracotta",
+    "carried_textures": "bpt_red_glazed_terracotta"
+  },
+  "botanypotstiers:mega_red_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_glazed_terracotta",
+    "carried_textures": "bpt_red_glazed_terracotta"
+  },
+  "botanypotstiers:mega_red_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_concrete",
+    "carried_textures": "bpt_red_concrete"
+  },
+  "botanypotstiers:mega_red_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_concrete",
+    "carried_textures": "bpt_red_concrete"
+  },
+  "botanypotstiers:mega_red_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_concrete",
+    "carried_textures": "bpt_red_concrete"
+  },
+  "botanypotstiers:mega_white_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_terracotta",
+    "carried_textures": "bpt_white_terracotta"
+  },
+  "botanypotstiers:mega_white_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_terracotta",
+    "carried_textures": "bpt_white_terracotta"
+  },
+  "botanypotstiers:mega_white_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_terracotta",
+    "carried_textures": "bpt_white_terracotta"
+  },
+  "botanypotstiers:mega_white_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_glazed_terracotta",
+    "carried_textures": "bpt_white_glazed_terracotta"
+  },
+  "botanypotstiers:mega_white_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_glazed_terracotta",
+    "carried_textures": "bpt_white_glazed_terracotta"
+  },
+  "botanypotstiers:mega_white_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_glazed_terracotta",
+    "carried_textures": "bpt_white_glazed_terracotta"
+  },
+  "botanypotstiers:mega_white_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_concrete",
+    "carried_textures": "bpt_white_concrete"
+  },
+  "botanypotstiers:mega_white_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_concrete",
+    "carried_textures": "bpt_white_concrete"
+  },
+  "botanypotstiers:mega_white_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_white_concrete",
+    "carried_textures": "bpt_white_concrete"
+  },
+  "botanypotstiers:mega_yellow_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_terracotta",
+    "carried_textures": "bpt_yellow_terracotta"
+  },
+  "botanypotstiers:mega_yellow_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_terracotta",
+    "carried_textures": "bpt_yellow_terracotta"
+  },
+  "botanypotstiers:mega_yellow_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_terracotta",
+    "carried_textures": "bpt_yellow_terracotta"
+  },
+  "botanypotstiers:mega_yellow_glazed_terracotta_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_glazed_terracotta",
+    "carried_textures": "bpt_yellow_glazed_terracotta"
+  },
+  "botanypotstiers:mega_yellow_glazed_terracotta_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_glazed_terracotta",
+    "carried_textures": "bpt_yellow_glazed_terracotta"
+  },
+  "botanypotstiers:mega_yellow_glazed_terracotta_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_glazed_terracotta",
+    "carried_textures": "bpt_yellow_glazed_terracotta"
+  },
+  "botanypotstiers:mega_yellow_concrete_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_concrete",
+    "carried_textures": "bpt_yellow_concrete"
+  },
+  "botanypotstiers:mega_yellow_concrete_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_concrete",
+    "carried_textures": "bpt_yellow_concrete"
+  },
+  "botanypotstiers:mega_yellow_concrete_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_yellow_concrete",
+    "carried_textures": "bpt_yellow_concrete"
+  },
+  "botanypotstiers:mega_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_bricks",
+    "carried_textures": "bpt_bricks"
+  },
+  "botanypotstiers:mega_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_bricks",
+    "carried_textures": "bpt_bricks"
+  },
+  "botanypotstiers:mega_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_bricks",
+    "carried_textures": "bpt_bricks"
+  },
+  "botanypotstiers:mega_stone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_stone_bricks",
+    "carried_textures": "bpt_stone_bricks"
+  },
+  "botanypotstiers:mega_stone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_stone_bricks",
+    "carried_textures": "bpt_stone_bricks"
+  },
+  "botanypotstiers:mega_stone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_stone_bricks",
+    "carried_textures": "bpt_stone_bricks"
+  },
+  "botanypotstiers:mega_mossy_stone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mossy_stone_bricks",
+    "carried_textures": "bpt_mossy_stone_bricks"
+  },
+  "botanypotstiers:mega_mossy_stone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mossy_stone_bricks",
+    "carried_textures": "bpt_mossy_stone_bricks"
+  },
+  "botanypotstiers:mega_mossy_stone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mossy_stone_bricks",
+    "carried_textures": "bpt_mossy_stone_bricks"
+  },
+  "botanypotstiers:mega_deepslate_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_deepslate_bricks",
+    "carried_textures": "bpt_deepslate_bricks"
+  },
+  "botanypotstiers:mega_deepslate_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_deepslate_bricks",
+    "carried_textures": "bpt_deepslate_bricks"
+  },
+  "botanypotstiers:mega_deepslate_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_deepslate_bricks",
+    "carried_textures": "bpt_deepslate_bricks"
+  },
+  "botanypotstiers:mega_tuff_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_tuff_bricks",
+    "carried_textures": "bpt_tuff_bricks"
+  },
+  "botanypotstiers:mega_tuff_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_tuff_bricks",
+    "carried_textures": "bpt_tuff_bricks"
+  },
+  "botanypotstiers:mega_tuff_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_tuff_bricks",
+    "carried_textures": "bpt_tuff_bricks"
+  },
+  "botanypotstiers:mega_mud_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mud_bricks",
+    "carried_textures": "bpt_mud_bricks"
+  },
+  "botanypotstiers:mega_mud_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mud_bricks",
+    "carried_textures": "bpt_mud_bricks"
+  },
+  "botanypotstiers:mega_mud_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_mud_bricks",
+    "carried_textures": "bpt_mud_bricks"
+  },
+  "botanypotstiers:mega_prismarine_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_prismarine_bricks",
+    "carried_textures": "bpt_prismarine_bricks"
+  },
+  "botanypotstiers:mega_prismarine_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_prismarine_bricks",
+    "carried_textures": "bpt_prismarine_bricks"
+  },
+  "botanypotstiers:mega_prismarine_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_prismarine_bricks",
+    "carried_textures": "bpt_prismarine_bricks"
+  },
+  "botanypotstiers:mega_nether_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_nether_bricks",
+    "carried_textures": "bpt_nether_bricks"
+  },
+  "botanypotstiers:mega_nether_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_nether_bricks",
+    "carried_textures": "bpt_nether_bricks"
+  },
+  "botanypotstiers:mega_nether_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_nether_bricks",
+    "carried_textures": "bpt_nether_bricks"
+  },
+  "botanypotstiers:mega_red_nether_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_nether_bricks",
+    "carried_textures": "bpt_red_nether_bricks"
+  },
+  "botanypotstiers:mega_red_nether_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_nether_bricks",
+    "carried_textures": "bpt_red_nether_bricks"
+  },
+  "botanypotstiers:mega_red_nether_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_red_nether_bricks",
+    "carried_textures": "bpt_red_nether_bricks"
+  },
+  "botanypotstiers:mega_polished_blackstone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_polished_blackstone_bricks",
+    "carried_textures": "bpt_polished_blackstone_bricks"
+  },
+  "botanypotstiers:mega_polished_blackstone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_polished_blackstone_bricks",
+    "carried_textures": "bpt_polished_blackstone_bricks"
+  },
+  "botanypotstiers:mega_polished_blackstone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_polished_blackstone_bricks",
+    "carried_textures": "bpt_polished_blackstone_bricks"
+  },
+  "botanypotstiers:mega_end_stone_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_end_stone_bricks",
+    "carried_textures": "bpt_end_stone_bricks"
+  },
+  "botanypotstiers:mega_end_stone_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_end_stone_bricks",
+    "carried_textures": "bpt_end_stone_bricks"
+  },
+  "botanypotstiers:mega_end_stone_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_end_stone_bricks",
+    "carried_textures": "bpt_end_stone_bricks"
+  },
+  "botanypotstiers:mega_quartz_bricks_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_quartz_bricks",
+    "carried_textures": "bpt_quartz_bricks"
+  },
+  "botanypotstiers:mega_quartz_bricks_hopper_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_quartz_bricks",
+    "carried_textures": "bpt_quartz_bricks"
+  },
+  "botanypotstiers:mega_quartz_bricks_waxed_botany_pot": {
+    "sound": "stone",
+    "textures": "bpt_quartz_bricks",
+    "carried_textures": "bpt_quartz_bricks"
+  }
+}

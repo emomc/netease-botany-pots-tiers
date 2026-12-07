@@ -1,0 +1,15 @@
+{
+  "resource_pack_name": "Botany Pots Tiers",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "bpt_elite_upgrade": {
+      "textures": "textures/items/elite_upgrade"
+    },
+    "bpt_ultra_upgrade": {
+      "textures": "textures/items/ultra_upgrade"
+    },
+    "bpt_mega_upgrade": {
+      "textures": "textures/items/mega_upgrade"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Standalone Botany Pots Tiers resource pack for NetEase Bedrock",
+    "name": "Botany Pots Tiers - Resources",
+    "uuid": "674b9ba3-d0af-4763-9b65-7a5b797f0e31",
+    "version": [
+      1,
+      0,
+      3
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "c4cae8ba-67cb-4f8c-bf38-4e5dc7a4f7d2",
+      "version": [
+        1,
+        0,
+        3
+      ]
+    }
+  ]
+}

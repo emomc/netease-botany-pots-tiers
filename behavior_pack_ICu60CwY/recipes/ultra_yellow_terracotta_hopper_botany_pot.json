@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "botanypotstiers:ultra_yellow_terracotta_hopper_botany_pot"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "group": "botanypotstiers:ultra_hopper_pot",
+    "ingredients": [
+      {
+        "item": "minecraft:hopper"
+      },
+      {
+        "item": "botanypotstiers:ultra_yellow_terracotta_botany_pot"
+      }
+    ],
+    "result": {
+      "item": "botanypotstiers:ultra_yellow_terracotta_hopper_botany_pot",
+      "count": 1
+    }
+  }
+}

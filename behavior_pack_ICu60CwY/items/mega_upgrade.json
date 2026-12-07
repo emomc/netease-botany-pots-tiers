@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "botanypotstiers:mega_upgrade",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "bpt_mega_upgrade"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "item.botanypotstiers.mega_upgrade"
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

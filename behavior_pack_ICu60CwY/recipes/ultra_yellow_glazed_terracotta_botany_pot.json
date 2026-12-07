@@ -1,0 +1,38 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "botanypotstiers:ultra_yellow_glazed_terracotta_botany_pot"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "group": "botanypotstiers:ultra_basic_pot",
+    "pattern": [
+      "MAM",
+      "MPM",
+      "BMB"
+    ],
+    "key": {
+      "M": {
+        "item": "minecraft:yellow_glazed_terracotta"
+      },
+      "A": {
+        "item": "minecraft:nether_star"
+      },
+      "P": {
+        "item": "botanypotstiers:elite_yellow_glazed_terracotta_botany_pot"
+      },
+      "B": {
+        "item": "minecraft:diamond_block"
+      }
+    },
+    "result": {
+      "item": "botanypotstiers:ultra_yellow_glazed_terracotta_botany_pot",
+      "count": 1
+    }
+  }
+}

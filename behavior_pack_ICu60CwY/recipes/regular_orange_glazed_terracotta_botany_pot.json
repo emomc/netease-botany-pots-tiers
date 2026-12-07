@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "botanypotstiers:regular_orange_glazed_terracotta_botany_pot"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "group": "botanypotstiers:regular_basic_pot",
+    "pattern": [
+      "MMM",
+      "MFM",
+      "MMM"
+    ],
+    "key": {
+      "M": {
+        "item": "minecraft:orange_glazed_terracotta"
+      },
+      "F": {
+        "item": "minecraft:flower_pot"
+      }
+    },
+    "result": {
+      "item": "botanypotstiers:regular_orange_glazed_terracotta_botany_pot",
+      "count": 1
+    }
+  }
+}

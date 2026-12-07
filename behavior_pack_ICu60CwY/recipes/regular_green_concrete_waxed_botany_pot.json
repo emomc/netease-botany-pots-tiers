@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "botanypotstiers:regular_green_concrete_waxed_botany_pot"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "group": "botanypotstiers:regular_waxed_pot",
+    "ingredients": [
+      {
+        "item": "minecraft:honeycomb"
+      },
+      {
+        "item": "botanypotstiers:regular_green_concrete_botany_pot"
+      }
+    ],
+    "result": {
+      "item": "botanypotstiers:regular_green_concrete_waxed_botany_pot",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "botanypotstiers:regular_cyan_glazed_terracotta_waxed_botany_pot",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

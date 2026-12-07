@@ -1,0 +1,132 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:block": {
+    "description": {
+      "identifier": "botanypotstiers:regular_brown_glazed_terracotta_botany_pot",
+      "category": "botany_pots",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.botanypotstiers:regular_brown_glazed_terracotta_botany_pot.name",
+      "minecraft:geometry": {
+        "identifier": "geometry.botanypotstiers.pot"
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "bpt_brown_glazed_terracotta",
+          "render_method": "alpha_test",
+          "ambient_occlusion": true
+        },
+        "material": {
+          "texture": "bpt_brown_glazed_terracotta",
+          "render_method": "alpha_test"
+        },
+        "material_top": {
+          "texture": "bpt_brown_glazed_terracotta",
+          "render_method": "alpha_test"
+        },
+        "stripe": {
+          "texture": "bpt_regular",
+          "render_method": "alpha_test"
+        },
+        "hopper_outside": {
+          "texture": "bpt_hopper_outside",
+          "render_method": "alpha_test"
+        },
+        "hopper_inside": {
+          "texture": "bpt_hopper_inside",
+          "render_method": "alpha_test"
+        },
+        "hopper_top": {
+          "texture": "bpt_hopper_top",
+          "render_method": "alpha_test"
+        }
+      },
+      "minecraft:item_visual": {
+        "geometry": {
+          "identifier": "geometry.botanypotstiers.pot"
+        },
+        "material_instances": {
+          "*": {
+            "texture": "bpt_brown_glazed_terracotta",
+            "render_method": "alpha_test"
+          },
+          "material": {
+            "texture": "bpt_brown_glazed_terracotta",
+            "render_method": "alpha_test"
+          },
+          "material_top": {
+            "texture": "bpt_brown_glazed_terracotta",
+            "render_method": "alpha_test"
+          },
+          "stripe": {
+            "texture": "bpt_regular",
+            "render_method": "alpha_test"
+          },
+          "hopper_outside": {
+            "texture": "bpt_hopper_outside",
+            "render_method": "alpha_test"
+          },
+          "hopper_inside": {
+            "texture": "bpt_hopper_inside",
+            "render_method": "alpha_test"
+          },
+          "hopper_top": {
+            "texture": "bpt_hopper_top",
+            "render_method": "alpha_test"
+          }
+        }
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          16,
+          16
+        ]
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          16,
+          16
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.8
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 2.0
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:loot": "loot_tables/blocks/regular_brown_glazed_terracotta_botany_pot.json",
+      "netease:solid": {
+        "value": true
+      },
+      "netease:block_entity": {
+        "tick": true,
+        "movable": false
+      },
+      "netease:block_container": {
+        "custom_description": "block.botanypotstiers.regular_brown_glazed_terracotta_botany_pot",
+        "screen_name": "botanypotstiers.basic_pot_screen",
+        "container_size": 2,
+        "hopper": {
+          "input": false,
+          "output": false
+        }
+      }
+    }
+  }
+}

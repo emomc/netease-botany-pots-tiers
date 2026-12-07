@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "botanypotstiers:regular_red_concrete_hopper_botany_pot"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "group": "botanypotstiers:regular_hopper_pot",
+    "ingredients": [
+      {
+        "item": "minecraft:hopper"
+      },
+      {
+        "item": "botanypotstiers:regular_red_concrete_botany_pot"
+      }
+    ],
+    "result": {
+      "item": "botanypotstiers:regular_red_concrete_hopper_botany_pot",
+      "count": 1
+    }
+  }
+}

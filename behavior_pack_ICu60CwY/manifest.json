@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Standalone Botany Pots Tiers behavior pack for NetEase Bedrock",
+    "name": "Botany Pots Tiers - Behavior",
+    "uuid": "f6bf0a7c-ff5a-4bb0-8f17-2f9259f04e16",
+    "version": [
+      1,
+      0,
+      3
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "39e6c7d0-950a-41f7-9767-7bd0a2c3cf07",
+      "version": [
+        1,
+        0,
+        3
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "674b9ba3-d0af-4763-9b65-7a5b797f0e31",
+      "version": [
+        1,
+        0,
+        3
+      ]
+    }
+  ]
+}
